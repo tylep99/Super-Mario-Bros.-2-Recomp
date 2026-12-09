@@ -1,0 +1,413 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5342C662-E307-35B5-AA63-596E957AD5DF}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>SMB2USA</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SMB2USA.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SMB2USA</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SMB2USA.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SMB2USA</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SMB2USA.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SMB2USA</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SMB2USA.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SMB2USA</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>shell32.lib;shared\mod\Debug\recomp_mod_core.lib;shared\mod\Debug\recomp_mod_hash.lib;shared\persistence\Debug\recomp_persistence_core.lib;shared\persistence\Debug\recomp_persistence_zlib.lib;shared\input\Debug\recomp_input_core.lib;shared\diagnostics\Debug\recomp_diagnostics_core.lib;ws2_32.lib;shared\audio\Debug\recomp_audio_core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Games/Super Mario Bros 2 Recomp/build/Debug/SMB2USA.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Games/Super Mario Bros 2 Recomp/build/Debug/SMB2USA.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>shell32.lib;shared\mod\Release\recomp_mod_core.lib;shared\mod\Release\recomp_mod_hash.lib;shared\persistence\Release\recomp_persistence_core.lib;shared\persistence\Release\recomp_persistence_zlib.lib;shared\input\Release\recomp_input_core.lib;shared\diagnostics\Release\recomp_diagnostics_core.lib;ws2_32.lib;shared\audio\Release\recomp_audio_core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Games/Super Mario Bros 2 Recomp/build/Release/SMB2USA.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Games/Super Mario Bros 2 Recomp/build/Release/SMB2USA.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>shell32.lib;shared\mod\MinSizeRel\recomp_mod_core.lib;shared\mod\MinSizeRel\recomp_mod_hash.lib;shared\persistence\MinSizeRel\recomp_persistence_core.lib;shared\persistence\MinSizeRel\recomp_persistence_zlib.lib;shared\input\MinSizeRel\recomp_input_core.lib;shared\diagnostics\MinSizeRel\recomp_diagnostics_core.lib;ws2_32.lib;shared\audio\MinSizeRel\recomp_audio_core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Games/Super Mario Bros 2 Recomp/build/MinSizeRel/SMB2USA.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Games/Super Mario Bros 2 Recomp/build/MinSizeRel/SMB2USA.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;NOMINMAX;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>shell32.lib;shared\mod\RelWithDebInfo\recomp_mod_core.lib;shared\mod\RelWithDebInfo\recomp_mod_hash.lib;shared\persistence\RelWithDebInfo\recomp_persistence_core.lib;shared\persistence\RelWithDebInfo\recomp_persistence_zlib.lib;shared\input\RelWithDebInfo\recomp_input_core.lib;shared\diagnostics\RelWithDebInfo\recomp_diagnostics_core.lib;ws2_32.lib;shared\audio\RelWithDebInfo\recomp_audio_core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Games/Super Mario Bros 2 Recomp/build/RelWithDebInfo/SMB2USA.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Games/Super Mario Bros 2 Recomp/build/RelWithDebInfo/SMB2USA.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Games\Super Mario Bros 2 Recomp\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;C:\Games\Super Mario Bros 2 Recomp\build\cycle-SMB2USA_native\sources.cmake;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe;C:\Games\Super Mario Bros 2 Recomp\build\smb2-seeds.txt;C:\Games\Super Mario Bros 2 Recomp\game.toml;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_cart.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\recomp_ui.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;C:\Games\Super Mario Bros 2 Recomp\build\cycle-SMB2USA_native\sources.cmake;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe;C:\Games\Super Mario Bros 2 Recomp\build\smb2-seeds.txt;C:\Games\Super Mario Bros 2 Recomp\game.toml;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_cart.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\recomp_ui.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;C:\Games\Super Mario Bros 2 Recomp\build\cycle-SMB2USA_native\sources.cmake;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe;C:\Games\Super Mario Bros 2 Recomp\build\smb2-seeds.txt;C:\Games\Super Mario Bros 2 Recomp\game.toml;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_cart.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\recomp_ui.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;C:\Games\Super Mario Bros 2 Recomp\build\cycle-SMB2USA_native\sources.cmake;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe;C:\Games\Super Mario Bros 2 Recomp\build\smb2-seeds.txt;C:\Games\Super Mario Bros 2 Recomp\game.toml;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_cart.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Games\Super Mario Bros 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Games\Super Mario Bros 2 Recomp\recomp-ui\recomp_ui.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Games\Super Mario Bros 2 Recomp\game_launcher.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\ZERO_CHECK.vcxproj">
+      <Project>{2CDDC44A-26B7-3754-B840-6ED08A955DD8}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\audio\recomp_audio_core.vcxproj">
+      <Project>{20A092BC-30E5-39A3-8783-898244B323E7}</Project>
+      <Name>recomp_audio_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\diagnostics\recomp_diagnostics_core.vcxproj">
+      <Project>{6223AC2E-F930-3C8C-B8E7-6B97EEE10540}</Project>
+      <Name>recomp_diagnostics_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\input\recomp_input_core.vcxproj">
+      <Project>{7037064A-D933-342A-9682-E93AA785E290}</Project>
+      <Name>recomp_input_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\mod\recomp_mod_core.vcxproj">
+      <Project>{5F8C798E-B487-3DBA-9415-FAACE528E8CD}</Project>
+      <Name>recomp_mod_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\mod\recomp_mod_hash.vcxproj">
+      <Project>{05C682AA-4D0E-3E2E-A71C-259B748FE81F}</Project>
+      <Name>recomp_mod_hash</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.vcxproj">
+      <Project>{8806B145-1043-378F-9B84-2A76978555D5}</Project>
+      <Name>recomp_persistence_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_zlib.vcxproj">
+      <Project>{EEC4905B-F222-3A94-AA26-05AB266B93DE}</Project>
+      <Name>recomp_persistence_zlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

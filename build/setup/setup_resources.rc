@@ -1,0 +1,53 @@
+#include <windows.h>
+#define IDR_GAME_EXE 101
+#define IDR_SDL2 102
+#define IDR_CONCRT 103
+#define IDR_MSVC 104
+#define IDR_MSVC1 105
+#define IDR_MSVC2 106
+#define IDR_MSVC_ATOMIC 107
+#define IDR_MSVC_CODECVT 108
+#define IDR_VCRUNTIME 109
+#define IDR_VCRUNTIME1 110
+#define IDR_CONFIG 111
+#define IDR_REPLAY_MANIFEST 112
+#define IDR_GAME_LAUNCHER 113
+IDR_GAME_EXE RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/SMB2USA-native.exe"
+IDR_GAME_LAUNCHER RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/SMB2USA.exe"
+IDR_SDL2 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/SDL2.dll"
+IDR_CONCRT RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/concrt140.dll"
+IDR_MSVC RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/msvcp140.dll"
+IDR_MSVC1 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/msvcp140_1.dll"
+IDR_MSVC2 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/msvcp140_2.dll"
+IDR_MSVC_ATOMIC RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/msvcp140_atomic_wait.dll"
+IDR_MSVC_CODECVT RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/msvcp140_codecvt_ids.dll"
+IDR_VCRUNTIME RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/vcruntime140.dll"
+IDR_VCRUNTIME1 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/vcruntime140_1.dll"
+IDR_CONFIG RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/config.ini"
+IDR_REPLAY_MANIFEST RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/mods/packages/nesrecomp.developer.replay/1.0.0/manifest.toml"
+#define IDR_UI_0 114
+IDR_UI_0 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/fonts/LatoLatin-Bold.ttf"
+#define IDR_UI_1 115
+IDR_UI_1 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/fonts/LatoLatin-Regular.ttf"
+#define IDR_UI_2 116
+IDR_UI_2 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/fonts/NotoSansSymbols2-Regular.ttf"
+#define IDR_UI_3 117
+IDR_UI_3 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/fonts/OpenMoji-black-glyf.ttf"
+#define IDR_UI_4 118
+IDR_UI_4 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/brand_mark.tga"
+#define IDR_UI_5 119
+IDR_UI_5 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/brand_nes.tga"
+#define IDR_UI_6 120
+IDR_UI_6 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/flags.png"
+#define IDR_UI_7 121
+IDR_UI_7 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/pad_nes.tga"
+#define IDR_UI_8 122
+IDR_UI_8 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/verdict_bad.tga"
+#define IDR_UI_9 123
+IDR_UI_9 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/verdict_none.tga"
+#define IDR_UI_10 124
+IDR_UI_10 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/verdict_ok.tga"
+#define IDR_UI_11 125
+IDR_UI_11 RCDATA "C:/Games/Super Mario Bros 2 Recomp/installer/../build/Release/assets/img/verdict_warn.tga"
+
+

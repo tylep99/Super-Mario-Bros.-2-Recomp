@@ -1,0 +1,117 @@
+[diagnostics] session version=development revision=unknown pointer_bits=64 time=UTC backend=cycle
+[diagnostics] Windows pid=18236 minidump_handler=ready dbghelp=ready processors=20
+[diagnostics] CPU=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel SSE2=1
+[diagnostics] executable=SMB2USA-native.exe module_base=00007FF625890000
+[diagnostics] Windows version=10.0 build=19045
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=5
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] startup: entered main; initializing host
+[diagnostics] mod catalog ready game=smb2-usa-rev1 target_crc32=ca594ace
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] entering launcher
+[launcher] SDL runtime 2.30.0 (SDL-release-2.30.0-0-g859844eae)
+[rui] color emoji backend: directwrite; flags: bundled sheet
+[launcher] gamepad opened: id=0 name="Nintendo Switch Pro Controller" guid=0300b7e67e0500000920000000006803 mapping="0300b7e67e0500000920000000006803,*,a:b0,b:b1,back:b4,dpdown:b12,dpleft:b13,dpright:b14,dpup:b11,guide:b5,leftshoulder:b9,leftstick:b7,lefttrigger:a4,leftx:a0,lefty:a1,rightshoulder:b10,rightstick:b8,righttrigger:a5,rightx:a2,righty:a3,start:b6,x:b2,y:b3,misc1:b15,crc:e6b7,platform:Windows"
+[diagnostics] PLAY: committing selected mods and verifying ROM
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] PLAY commit result=1
+[diagnostics] launcher returned action=0
+[diagnostics] launcher handoff result=0
+[diagnostics] settings scale=3 fullscreen=0 integer=1 linear=0 audio=1 volume=100 skip_launcher=0 view=0 SDL=2.30.0 platform=Windows
+[diagnostics] reading selected ROM
+[diagnostics] starting selected mod plugins
+ppu: implementation=NATIVE (build-fixed)
+[diagnostics] machine powered on mapper=4 native_prg_hash=9E35ED9C actual_prg_hash=9E35ED9C
+[diagnostics] initializing game presentation
+[diagnostics] game presentation ready
+[path] report startup
+[path] providers picture=NATIVE (engine default) audio=apu-operation (engine default) synthesis=legacy clock=native-intervals (engine default) wait=native-wait (engine default)
+[path] image mapper=4 region=ntsc cpu=recompiled+interpreter cartridge=stock cheats=0
+[path] picture unit=completed-picture-frames native=0 emulated=0 native_pct=0.000000 emulated_pct=0.000000
+[path] audio synthesis=emulated unit=synthesized-mono-samples native=0 emulated=0 native_pct=0.000000 emulated_pct=0.000000 scheduling=separate
+[path] prg_guards engine_default=on built=1 calls=0 rechecks=0 rejected=0 timing_samples=0 sampled_elapsed_ns=0 clock_errors=0 clock=host-monotonic-nanoseconds cost=unmeasured scope=modified-image-validation-only
+[path] fallbacks none
+[diagnostics] initializing SDL video/controllers/audio
+vsync available: disabled while fast-forwarding or uncapped
+[diagnostics] game window ready driver=windows renderer=direct3d flags=14 texture=256x240 displays=1
+[diagnostics] audio device=2 driver=wasapi rate=48000 device_rate=48000 bridge=recomp-audio-core game_controllers=1
+[cyc input] controller 0: Nintendo Switch Pro Controller (0300b7e67e0500000920000000006803)
+[replay] recording to C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/game/diagnostics/game-replay-20261209-132944-18236-NNNNNN.cycreplay (background writer; one hour or 256 MiB of checkpoints; attach every segment and sidecar, or ask for one bug-report file: TCP replay_report)
+[diagnostics] [replay] recording to C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/game/diagnostics/game-replay-20261209-132944-18236-NNNNNN.cycreplay (background writer; one hour or 256 MiB of checkpoints; attach every segment and sidecar, or ask for one bug-report file: TCP replay_report)
+[diagnostics] heartbeat frame=1 cycles=27394 pc=FF5D
+[cyc ui] f=143 menu open
+[cyc ui] f=143 menu closed
+[diagnostics] heartbeat frame=300 cycles=8931768 pc=EAC5
+[diagnostics] heartbeat frame=600 cycles=17865925 pc=EAC5
+[diagnostics] heartbeat frame=900 cycles=26800079 pc=EAC3
+[diagnostics] heartbeat frame=1200 cycles=35734228 pc=EAC3
+[diagnostics] heartbeat frame=1500 cycles=44668377 pc=EAC5
+[diagnostics] heartbeat frame=1800 cycles=53602542 pc=EAC5
+[diagnostics] heartbeat frame=2100 cycles=62536691 pc=EAC3
+[diagnostics] heartbeat frame=2400 cycles=71470842 pc=EAC3
+[diagnostics] heartbeat frame=2700 cycles=80404992 pc=EAC3
+[diagnostics] heartbeat frame=3000 cycles=89339140 pc=EAC5
+[diagnostics] heartbeat frame=3300 cycles=98273290 pc=EAC3
+[diagnostics] heartbeat frame=3600 cycles=107207442 pc=EAC3
+[diagnostics] heartbeat frame=3900 cycles=116141590 pc=EAC5
+[diagnostics] heartbeat frame=4200 cycles=125075746 pc=EAC5
+[diagnostics] heartbeat frame=4500 cycles=134009897 pc=EAC5
+[diagnostics] heartbeat frame=4800 cycles=142944049 pc=EAC3
+[cyc ui] f=5016 menu open
+[cyc ui] f=5016 menu closed
+[cyc ui] f=5049 menu open
+[diagnostics] game loop ended; releasing SDL resources
+[replay] 5049 frames in 10 segments (last 10); recording cost per frame: 541.8 us total (begin 16.1, hashes 525.7; checkpoints are 1.4 of begin); 10 checkpoints, mean 0.68 ms, worst 1.13 ms
+[diagnostics] [replay] 5049 frames in 10 segments (last 10); recording cost per frame: 541.8 us total (begin 16.1, hashes 525.7; checkpoints are 1.4 of begin); 10 checkpoints, mean 0.68 ms, worst 1.13 ms
+[diagnostics] audio bridge: pushed=4032495 pulled=4029440 underruns=0 overflow_drops=0 concealed=4/3962 stall_silences=0
+[path] report exit
+[path] providers picture=NATIVE (engine default) audio=apu-operation (engine default) synthesis=legacy clock=native-intervals (engine default) wait=native-wait (engine default)
+[path] image mapper=4 region=ntsc cpu=recompiled+interpreter cartridge=stock cheats=0
+[path] picture unit=completed-picture-frames native=5049 emulated=0 native_pct=100.000000 emulated_pct=0.000000
+[path] audio synthesis=emulated unit=synthesized-mono-samples native=0 emulated=4032495 native_pct=0.000000 emulated_pct=100.000000 scheduling=separate
+[path] prg_guards engine_default=on built=1 calls=0 rechecks=0 rejected=0 timing_samples=0 sampled_elapsed_ns=0 clock_errors=0 clock=host-monotonic-nanoseconds cost=unmeasured scope=modified-image-validation-only
+[path] cpu cycles=150359392 recompiled=65.0% interpreted=35.0% (rom 35.02% in 16318831 dispatch misses, ram 0.00% in 0 instructions, $6000+ 0.00%, $2000-$5FFF 0.00%) native_cycles=97701173 interpreted_cycles=52658212 unit=guest-cycles counted_cycles=150359385 native_percent=64.978434 interpreted_percent=35.021566
+[path] clock frames=5049 native_interval=62.6% full_clock=35.7% dma=1.8% full-clock reasons: device_io=15.6% interpreter_fetch=10.9% disabled=9.0% irq_line=0.1% tick_not_1=0.0% ppu_idle_end=0.0%
+[path] wait native=50.8% of cycles, 6658 loop entries of 13285 candidates (6627 declined)
+[path] fallbacks none
+[diagnostics] exit code=0 frame=5049 cycles=150359392 pc=EAC5
+HR_frames frames=5049 nmi=5040 irq=0
+HR_guest instructions=22162481 main=19455260 nmi=2707221 irq=0 cycles_main=138358292 cycles_nmi=12001100 cycles_irq=0
+HR_full cycles=53610820 ctx_main=53023220 ctx_nmi=587600 ctx_irq=0 dma=2631663 dma_oam=2588380
+HR_oam_dma native_cycles=0 native_spans=0 full_cycles=2588380 full_start=0 full_dmc=0 full_source=0 full_held_io=0 full_board_snoop=0 full_window=0 full_not_built=2588380
+HR_board mapper=4 name=MMC3 intervals=deadline decline=none region=ntsc extra_lines=0
+HR_full_site none=1 ram_r=9322366 ram_w=4315129 rom_fold=100519 fetch_rom=130366 code_ram=0 io_r=23134894 io_w=288714 watch_w=0 fetch_interp=16318831
+HR_full_reason disabled=13604201 int_pending=21582 observer=0 tick_not_1=51764 board=0 irq_line=96915 board_deadline=0 nmi_edge=5940 nmi_input=4986 apu_oamdma=5039 apu_dmc=23568 apu_frameirq=23196 apu_other=0 ppu_blank=0 ppu_general=0 ppu_unknown=0 ppu_idle_end=31189 ppu_mmc3_a12=0 ppu_line_249=0 ppu_limit_nonzero=0 region=0
+HR_io_read 2002=16446 2007=0 ppu_other=0 4015=0 4016_7=159632 apu_io_other=2664 4020_5fff=0 6000_7fff=208641 rom_8000=22747511 ram=0
+HR_io_write w2000=9370 w2001=10028 w2002=0 w2003=5040 w2004=0 w2005=9966 w2006=21928 w2007=26118 w4014=5040 wapu_regs=33926 w4016=19954 w4018_5fff=0 w6000_7fff=8839 w8000=69250 w8001=69250 wa000=4 wa001=1 wc000=0 wc001=0 we000=0 we001=0
+HR_interval cycles=94116909 ctx_main=85294534 ctx_nmi=8822375 ctx_irq=0 end_limit=26006 end_io_read=392411 end_io_write=273791 end_cs_other=0 end_other=26845
+HR_interval_len_log2 b0=3247 b1=40218 b2=195055 b3=141310 b4=240445 b5=53972 b6=25982 b7=3803 b8=4994 b9=1662 b10=3551 b11=19 b12=284 b13=2935 b14=1576 b15=0 b16=0
+HR_reason_x_ppu (rows: primary reason; cols: ppu blank general unknown idle_end mmc3_a12 line_249 limit_nonzero)
+HR_x disabled 0 0 0 25 0 0 13604176
+HR_x int_pending 0 0 0 0 0 0 21582
+HR_x tick_not_1 0 0 0 2 0 0 51762
+HR_x irq_line 0 0 0 16 0 0 96899
+HR_x nmi_edge 0 0 0 0 0 0 5940
+HR_x nmi_input 0 0 0 0 0 0 4986
+HR_x apu_oamdma 0 0 0 0 0 0 5039
+HR_x apu_dmc 0 0 0 2 0 0 23566
+HR_x apu_frameirq 0 0 0 1 0 0 23195
+HR_x ppu_idle_end 0 0 0 31189 0 0 0
+HR_ppu_frame calls=0 dots=0 rows=0
+HR_ppu_fullclock_dots unknown=0 blank=0 general=0 render=0 idle=0 render_ge253=0 tail_calls=0 tail_dots=0
+HR_ppu_interval_dots calls=0 idle_bulk=0 raster_span=0 raster_tiles=0 sprite_span=0 short=0 sprite_dots_ctr=0
+HR_ppu_native on=1 fallback=none fallback_powerons=0 syncs=3019095 spans=4298843 services=1404360 reads=16446 writes=1372690 cart_syncs=138505 lands=51014 frames_drawn=5049 frames_undrawn=0 lines_drawn=1211760 a12_offers=3109477 irq_predictions=0 interval_cycles=94116909 oam_read_approx=0 hdpack_frames_unserved=0 pipe_approx=0 a12_prg_edges=0 hdpack_switches=0
+HR_apu apu_cycle_calls=8755880 interval_cycles=94116909 constant_skipped_cycles=141603513 constant_spans=10787736 audio_on_cycles=8755879 irq_inhibit=1 five_step=1 dmc_playing=0
+HR_apu_operation built=1 eligible=1 active=1 decline=none board=4
+HR_unobserved audio_output_cycles=0 spans=0 now=0 picture=produced
+HR_wait built=1 active=1 cycles=76425324 iterations=12737554 spans=10996
+HR_wait_jump attempts=0 entries=0
+HR_wait_poll attempts=13285 entries=6658 decline_interrupt_pending=1642 decline_exiting=4985
+HR_wait_copy attempts=0 entries=0
+[diagnostics] diagnostics stopped frame=5049 cycles=150359392 pc=EAC5

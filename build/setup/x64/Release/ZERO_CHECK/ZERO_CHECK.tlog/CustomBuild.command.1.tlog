@@ -1,0 +1,10 @@
+^C:\GAMES\SUPER MARIO BROS 2 RECOMP\BUILD\SETUP\CMAKEFILES\77BDE5996C1304A9EC8151CF4F627EB2\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp/installer" "-BC:/Games/Super Mario Bros 2 Recomp/build/setup" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Games/Super Mario Bros 2 Recomp/build/setup/SMB2RecompSetup.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^C:\GAMES\SUPER MARIO BROS 2 RECOMP\NESRECOMP\EXTERNAL\SHARED-CORES\RECOMP-MOD-CORE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/shared/mod/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
