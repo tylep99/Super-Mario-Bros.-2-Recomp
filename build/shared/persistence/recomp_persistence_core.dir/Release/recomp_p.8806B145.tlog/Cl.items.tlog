@@ -1,0 +1,6 @@
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\state_envelope.cpp;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\state_envelope.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\sha256.cpp;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\sha256.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\atomic_file.c;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\atomic_file.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\native_writer.c;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\native_writer.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\worker.cpp;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\worker.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\src\slot_store.cpp;C:\Games\Super Mario Bros 2 Recomp\build\shared\persistence\recomp_persistence_core.dir\Release\slot_store.obj

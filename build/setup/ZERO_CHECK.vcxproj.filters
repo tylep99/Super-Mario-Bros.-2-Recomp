@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Games\Super Mario Bros 2 Recomp\build\setup\CMakeFiles\77bde5996c1304a9ec8151cf4f627eb2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B2C366BE-492E-3153-947A-FFAFFF7DA24D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

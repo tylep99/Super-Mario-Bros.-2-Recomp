@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/cmake.verify_globs
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/external/shared-cores/recomp-mod-core/CMakeLists.txt
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/external/shared-cores/recomp-mod-core/cmake/RecompModHash.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CTest.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CTestUseLaunchers.cmake

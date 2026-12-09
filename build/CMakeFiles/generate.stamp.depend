@@ -1,0 +1,92 @@
+# CMake generation dependency list for this directory.
+C:/Games/Super Mario Bros 2 Recomp/CMakeLists.txt
+C:/Games/Super Mario Bros 2 Recomp/Super Mario Bros. 2 (USA) (Rev 1).nes
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/4.4.4/CMakeCCompiler.cmake
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/4.4.4/CMakeCXXCompiler.cmake
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/4.4.4/CMakeRCCompiler.cmake
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/4.4.4/CMakeSystem.cmake
+C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/cmake.verify_globs
+C:/Games/Super Mario Bros 2 Recomp/build/cycle-SMB2USA_native/sources.cmake
+C:/Games/Super Mario Bros 2 Recomp/build/nesrecomp-host/Release/NESRecomp.exe
+C:/Games/Super Mario Bros 2 Recomp/build/smb2-seeds.txt
+C:/Games/Super Mario Bros 2 Recomp/game.toml
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/cmake/NesBuildPaths.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/cmake/NesBuildProfile.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/cmake/NesGeneratedCodePolicy.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/cmake/NesSharedRuntime.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_barcode.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_cart.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_eeprom.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_fds.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_fds_hle.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_nvram.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/common/nes_video_geometry.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/CMakeLists.txt
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/cpu6502_decoder.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/cpu6502_decoder.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/cyc_codegen.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/cyc_codegen.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/game_config.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/game_config.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/main_nes.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/rom_parser.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/rom_parser.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/toml.c
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/recompiler/src/toml.h
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/cyc/cyc.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/cyc/ppu_implementation.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/cyc/project.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/external/SDL2/cmake/sdl2-config-version.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/external/SDL2/cmake/sdl2-config.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/runner/recomp_net.cmake
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/tools/cyc/known_devices.tsv
+C:/Games/Super Mario Bros 2 Recomp/nesrecomp/tools/cyc/prepare_project.py
+C:/Games/Super Mario Bros 2 Recomp/recomp-ui/cmake/recomp_gl.cmake
+C:/Games/Super Mario Bros 2 Recomp/recomp-ui/cmake/recomp_state_browser.cmake
+C:/Games/Super Mario Bros 2 Recomp/recomp-ui/cmake/recomp_ui_assets.cmake
+C:/Games/Super Mario Bros 2 Recomp/recomp-ui/recomp_ui.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FeatureSummary.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindGit.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPython/Support.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPython3.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/InstallRequiredSystemLibraries.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckFlagCommonConfig.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake

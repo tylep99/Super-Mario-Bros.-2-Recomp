@@ -1,0 +1,6 @@
+# Accessories decided at configure time (runner/cyc/project.cmake)
+zapper_port=
+zapper_source=none (standard controllers or not in the cartridge database)
+players=1
+players_source=PLAYERS
+database_input_device=

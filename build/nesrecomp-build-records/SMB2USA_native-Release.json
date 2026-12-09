@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "target": "SMB2USA_native",
+  "configuration": "Release",
+  "profile": "quick",
+  "compiler_flags": {
+    "origin": "unavailable (no matching generated target flags)",
+    "groups": [],
+    "debug_definitions": {}
+  },
+  "identity": "captured after target link; dirty marks tracked source changes",
+  "sources": {
+    "title": {
+      "commit": null,
+      "dirty": null
+    },
+    "engine": {
+      "commit": null,
+      "dirty": null
+    },
+    "launcher": {
+      "commit": null,
+      "dirty": null
+    }
+  }
+}

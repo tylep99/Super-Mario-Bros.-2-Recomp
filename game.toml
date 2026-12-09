@@ -1,0 +1,4 @@
+[game]
+output_prefix = "smb2_usa_rev1"
+cycle_accurate = true
+cycle_seed_file = "build/smb2-seeds.txt"

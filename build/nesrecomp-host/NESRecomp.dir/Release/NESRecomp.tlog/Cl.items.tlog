@@ -1,0 +1,6 @@
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\main_nes.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\rom_parser.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\cpu6502_decoder.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\cyc_codegen.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\game_config.obj
+C:\Games\Super Mario Bros 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\NESRecomp.dir\Release\toml.obj
