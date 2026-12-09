@@ -1,27 +1,47 @@
-# Super Mario Bros. 2 (USA, Rev 1) native recompilation
+# Super Mario Bros. 2 (USA, Rev 1) Recompilation
 
-## Setup
+This project builds a native Windows version of **Super Mario Bros. 2 (USA, Rev 1)** with the cycle-accurate NESRecomp runtime. The port is an early baseline: native code has been generated from an initial route, while code outside the profiled set runs through the runtime interpreter. It has not been audited for a complete playthrough.
 
-Run [setup.exe](setup.exe). Choose the `.nes` file from anywhere on your device when prompted. Setup verifies that it is the supported **Super Mario Bros. 2 (USA, Rev 1)** ROM, then puts the game and a copy of the ROM in the `game` folder inside this project and creates a desktop shortcut. The ROM is not included in the installer; your original file is left where it is. Reinstalling preserves existing settings and saves. The installed `game\SMB2USA.exe` automatically uses the ROM beside it, so it can also be launched directly.
+## Install and play
 
-The game build is a native Windows recompilation using NESRecomp's cycle-accurate runtime. The selected ROM is checked against the revision used to generate the native code, so other regions or revisions are not accepted.
+Run [`setup.exe`](setup.exe) and select your own `.nes` ROM when prompted. Setup verifies that the file is the supported USA Rev 1 revision, installs the game under `game`, copies the ROM there, and creates a desktop shortcut. The ROM is not included. Your source ROM stays where it is, and reinstalling preserves the existing `config.ini` and save files.
 
-## In-game settings
+You can also launch `game\SMB2USA.exe` directly. The launcher starts `SMB2USA-native.exe` with the ROM beside it. Other regions and revisions are not supported by this build.
 
-Use the keyboard or mouse to navigate the launcher and in-game menus. Press **Escape** while playing to open the settings menu; use the arrow keys to move, **Enter** to select, and **Escape** or **Backspace** to go back. The game menus expose only Player 1 controls. Controller input still works in the game and can be assigned in **Controls**. In **Display**, choose **Fullscreen** to toggle fullscreen. Settings are saved in `config.ini` beside the game.
+## Controls and settings
 
-## Play from this project folder
+Use the keyboard or mouse to navigate the launcher and in-game menus. While playing, press **Escape** to open settings. Use the arrow keys to move, **Enter** to select, and **Escape** or **Backspace** to go back.
 
-```powershell
-.\build\Release\SMB2USA.exe
-```
+The settings menu exposes Player 1 controls. Controllers also work in game and can be assigned under **Controls**. Under **Display**, choose **Fullscreen** to toggle fullscreen. Settings are stored in `config.ini` beside the installed game.
 
-## Rebuild
+## Build from source
 
-Requires Windows x64, Visual Studio 2022 C++ Build Tools, CMake 3.20+, Python 3.11+, and the `nesrecomp` source checkout in this folder.
+### Requirements
+
+- Windows x64
+- Visual Studio 2022 C++ Build Tools
+- CMake 3.20 or newer
+- Python 3.11 or newer
+- The NESRecomp source checkout in the `nesrecomp` folder
+- The supported Super Mario Bros. 2 (USA, Rev 1) ROM in the project root
+
+The ROM is an input to generation and is not distributed by this project. Keep your own lawful copy of it.
+
+### Build
+
+From PowerShell in this project folder, run:
 
 ```powershell
 .\build_setup.ps1
 ```
 
-The current port is an early baseline, not a complete playthrough audit. Native code coverage is profiled from the initial route; instructions outside the profiled set use the engine's interpreter.
+This configures and builds the native game and then packages `setup.exe`. The game executable is written to `build\Release\SMB2USA.exe`; the installer is written to the project root. The launcher can find the project-root ROM when run from the build output folder.
+
+To configure or build only the game manually:
+
+```powershell
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+cmake --build build --config Release --parallel
+```
+
+CMake expects the ROM at `Super Mario Bros. 2 (USA) (Rev 1).nes` and NESRecomp at `nesrecomp`. Override `NESRECOMP_ROOT` or `NESRECOMP_ROM` at configure time if your checkouts or ROM are elsewhere.
