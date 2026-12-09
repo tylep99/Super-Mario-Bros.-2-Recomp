@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/shared/mod/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/shared/persistence/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/shared/input/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/shared/diagnostics/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/shared/audio/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/recomp-net-build/cmake_install.cmake",
+		"C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/retcomm-rbengine-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,7 @@
+[NESRecomp] Loading ROM: C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes
+[NESRecomp] ROM: 8 PRG banks x 16KB, Mapper 4
+[NESRecomp] Vectors: NMI=$EB94  RESET=$FF50  IRQ=$FFF0
+[GameConfig] Loaded TOML: C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml (prefix='smb2_usa_rev1', 0 extra funcs, 0 forced interp)
+[NESRecomp] Game config: C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml  (prefix='smb2_usa_rev1', 0 trampolines, 0 known tables, 0 split tables, 0 extra funcs)
+[NESRecomp] cycle-accurate: 543 seeds from C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build\smb2-seeds.txt
+[NESRecomp] cycle-accurate (MMC3, 128 KB PRG in 32 banks of 4KB): 3226 instructions compiled, 1 left to the interpreter (they cross $FFFF or into a bank the board does not fix) -> generated/game_cyc.c + 4 bank files

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\installer\setup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\installer\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\setup\setup_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E10349B8-36B3-3768-8658-5FAF2E510416}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

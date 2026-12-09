@@ -1,0 +1,12 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.19045.
+-- The C compiler identification is MSVC 19.44.35230.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test NESRECOMP_HAS_PATHMAP
+-- Performing Test NESRECOMP_HAS_PATHMAP - Success
+-- Configuring done (2.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host

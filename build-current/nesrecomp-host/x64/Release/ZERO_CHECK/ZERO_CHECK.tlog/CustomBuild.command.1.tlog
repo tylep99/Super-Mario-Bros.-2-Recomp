@@ -1,0 +1,10 @@
+^C:\USERS\TYLER\DESKTOP\SUPER MARIO BROS. 2 RECOMP\BUILD-CURRENT\NESRECOMP-HOST\CMAKEFILES\8EE4EECCCB1E7ECD66CFDD8681D4447C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/recompiler" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host/NESRecomp.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
