@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{62A4149F-6090-3EE0-8A42-483C074D9E49}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>SMB2USA_native</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SMB2USA_native.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SMB2USA-native</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SMB2USA_native.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SMB2USA-native</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SMB2USA_native.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SMB2USA-native</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SMB2USA_native.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SMB2USA-native</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../include" /experimental:deterministic "/pathmap:C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp=." /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION="development";CYC_BUILD_REVISION="unknown";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID="smb2-usa-rev1";CYC_MOD_ROM_CRC32="ca594ace";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=1;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256="728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=1;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION=\"development\";CYC_BUILD_REVISION=\"unknown\";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID=\"smb2-usa-rev1\";CYC_MOD_ROM_CRC32=\"ca594ace\";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=1;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256=\"728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca\";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=1;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>										</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_atomic_wait.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_codecvt_ids.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/concrt140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../lib/x64/SDL2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/fonts"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_analog.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_digital.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/memcard.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_psx.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_gba.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_empty.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_red.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_blue.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_yellow.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_green.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/cart_green.LICENSE.txt" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/boxart_sonic1.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/brand_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_ps2.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/pad_saturn.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/boxart.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/BOXART-NOTICE.md" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/tpak_empty.tga"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Bold.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/OpenMoji-black-glyf.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/NotoSansSymbols2-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/fonts/"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/brand_mark.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_ok.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_warn.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_bad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_none.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/flags.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/assets/img/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\python3.13.exe" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/tools/build_record.py" capture --build "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --project "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" --engine "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp" --target SMB2USA_native --configuration Debug --launcher "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>ws2_32.lib;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\lib\x64\SDL2.lib;opengl32.lib;ws2_32.lib;d2d1.lib;dwrite.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;recomp-net-build\Debug\recomp_net.lib;retcomm-rbengine-build\Debug\retcomm_rbengine.lib;shared\mod\Debug\recomp_mod_core.lib;shared\mod\Debug\recomp_mod_hash.lib;shared\persistence\Debug\recomp_persistence_core.lib;shared\persistence\Debug\recomp_persistence_zlib.lib;shared\input\Debug\recomp_input_core.lib;shared\diagnostics\Debug\recomp_diagnostics_core.lib;shared\audio\Debug\recomp_audio_core.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA-native.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <EnableUAC>false</EnableUAC>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/SMB2USA-native.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDataBaseFile>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Debug/SMB2USA-native.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\windows\recomp_utf8.manifest;</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../include" /experimental:deterministic "/pathmap:C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp=." /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION="development";CYC_BUILD_REVISION="unknown";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID="smb2-usa-rev1";CYC_MOD_ROM_CRC32="ca594ace";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256="728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION=\"development\";CYC_BUILD_REVISION=\"unknown\";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID=\"smb2-usa-rev1\";CYC_MOD_ROM_CRC32=\"ca594ace\";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256=\"728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca\";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>										</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_atomic_wait.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_codecvt_ids.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/concrt140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../lib/x64/SDL2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/fonts"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_analog.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_digital.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/memcard.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_psx.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_gba.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_empty.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_red.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_blue.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_yellow.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_green.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/cart_green.LICENSE.txt" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/boxart_sonic1.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/brand_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_ps2.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/pad_saturn.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/boxart.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/BOXART-NOTICE.md" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/tpak_empty.tga"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Bold.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/OpenMoji-black-glyf.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/NotoSansSymbols2-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/fonts/"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/brand_mark.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_ok.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_warn.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_bad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_none.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/flags.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/assets/img/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\python3.13.exe" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/tools/build_record.py" capture --build "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --project "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" --engine "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp" --target SMB2USA_native --configuration Release --launcher "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\lib\x64\SDL2.lib;opengl32.lib;ws2_32.lib;d2d1.lib;dwrite.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;recomp-net-build\Release\recomp_net.lib;retcomm-rbengine-build\Release\retcomm_rbengine.lib;shared\mod\Release\recomp_mod_core.lib;shared\mod\Release\recomp_mod_hash.lib;shared\persistence\Release\recomp_persistence_core.lib;shared\persistence\Release\recomp_persistence_zlib.lib;shared\input\Release\recomp_input_core.lib;shared\diagnostics\Release\recomp_diagnostics_core.lib;shared\audio\Release\recomp_audio_core.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA-native.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <EnableUAC>false</EnableUAC>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/SMB2USA-native.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDataBaseFile>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/Release/SMB2USA-native.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\windows\recomp_utf8.manifest;</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../include" /experimental:deterministic "/pathmap:C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp=." /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION="development";CYC_BUILD_REVISION="unknown";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID="smb2-usa-rev1";CYC_MOD_ROM_CRC32="ca594ace";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256="728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION=\"development\";CYC_BUILD_REVISION=\"unknown\";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID=\"smb2-usa-rev1\";CYC_MOD_ROM_CRC32=\"ca594ace\";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256=\"728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca\";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>										</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_atomic_wait.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_codecvt_ids.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/concrt140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../lib/x64/SDL2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/fonts"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_analog.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_digital.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/memcard.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_psx.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_gba.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_empty.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_red.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_blue.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_yellow.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_green.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/cart_green.LICENSE.txt" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/boxart_sonic1.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/brand_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_ps2.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/pad_saturn.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/boxart.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/BOXART-NOTICE.md" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/tpak_empty.tga"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Bold.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/OpenMoji-black-glyf.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/NotoSansSymbols2-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/fonts/"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/brand_mark.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_ok.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_warn.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_bad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_none.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/flags.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/assets/img/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\python3.13.exe" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/tools/build_record.py" capture --build "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --project "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" --engine "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp" --target SMB2USA_native --configuration MinSizeRel --launcher "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\lib\x64\SDL2.lib;opengl32.lib;ws2_32.lib;d2d1.lib;dwrite.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;recomp-net-build\MinSizeRel\recomp_net.lib;retcomm-rbengine-build\MinSizeRel\retcomm_rbengine.lib;shared\mod\MinSizeRel\recomp_mod_core.lib;shared\mod\MinSizeRel\recomp_mod_hash.lib;shared\persistence\MinSizeRel\recomp_persistence_core.lib;shared\persistence\MinSizeRel\recomp_persistence_zlib.lib;shared\input\MinSizeRel\recomp_input_core.lib;shared\diagnostics\MinSizeRel\recomp_diagnostics_core.lib;shared\audio\MinSizeRel\recomp_audio_core.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA-native.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <EnableUAC>false</EnableUAC>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/SMB2USA-native.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDataBaseFile>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/MinSizeRel/SMB2USA-native.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\windows\recomp_utf8.manifest;</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../include" /experimental:deterministic "/pathmap:C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp=." /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION="development";CYC_BUILD_REVISION="unknown";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID="smb2-usa-rev1";CYC_MOD_ROM_CRC32="ca594ace";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256="728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NESRECOMP_NATIVE_INTERVALS=1;CYC_HOST_EXTRAS_STRONG=1;_CRT_SECURE_NO_WARNINGS;CYC_BUILD_VERSION=\"development\";CYC_BUILD_REVISION=\"unknown\";CYC_STARTUP_DIAGNOSTICS=1;CYC_GAME_PLAYERS=1;NESRECOMP_GAME_PLAYERS=1;NESRECOMP_ENABLE_MODS=1;CYC_MOD_GAME_ID=\"smb2-usa-rev1\";CYC_MOD_ROM_CRC32=\"ca594ace\";CYC_WITH_GLSL;CYC_WITH_SDL;NESRECOMP_DEBUG_TCP=0;RECOMP_LAUNCHER;RECOMP_UI_ENABLE_MODS=1;SDL_MAIN_HANDLED;CYC_WITH_RECOMP_UI;CYC_LAUNCHER_ROM_SHA256=\"728d0ca6751b0c039fc3e34f2e7f27a870afcab30f5e270244ac40979c5f69ca\";NESRECOMP_BUILD_INPUT_PATHS=0;NESRECOMP_DEBUG_RINGS=0;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-mod-core\cmake\..\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-persistence-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-input-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-diagnostics-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-audio-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\..\external\shared-cores\recomp-presentation-core\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\recomp-net\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>										</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_atomic_wait.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/msvcp140_codecvt_ids.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140_1.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/vcruntime140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT/concrt140.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/runner/external/SDL2/cmake/../lib/x64/SDL2.dll" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/fonts"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_analog.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_digital.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/memcard.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_psx.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_gba.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_n64.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_empty.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_red.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_blue.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_yellow.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_green.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/cart_green.LICENSE.txt" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_genesis.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/boxart_sonic1.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_gb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_gbc.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_nds.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/brand_vb.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_ps2.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/pad_saturn.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/boxart.jpg" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/BOXART-NOTICE.md" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/tpak_empty.tga"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/LatoLatin-Bold.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/OpenMoji-black-glyf.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/fonts/NotoSansSymbols2-Regular.ttf" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/fonts/"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/brand_mark.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_ok.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_warn.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_bad.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/verdict_none.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/common/img/flags.png" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/pad_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui/assets/consoles/nes/img/brand_nes.tga" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/assets/img/"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\python3.13.exe" "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp/tools/build_record.py" capture --build "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --project "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" --engine "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/nesrecomp" --target SMB2USA_native --configuration RelWithDebInfo --launcher "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/recomp-ui"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\..\lib\x64\SDL2.lib;opengl32.lib;ws2_32.lib;d2d1.lib;dwrite.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;recomp-net-build\RelWithDebInfo\recomp_net.lib;retcomm-rbengine-build\RelWithDebInfo\retcomm_rbengine.lib;shared\mod\RelWithDebInfo\recomp_mod_core.lib;shared\mod\RelWithDebInfo\recomp_mod_hash.lib;shared\persistence\RelWithDebInfo\recomp_persistence_core.lib;shared\persistence\RelWithDebInfo\recomp_persistence_zlib.lib;shared\input\RelWithDebInfo\recomp_input_core.lib;shared\diagnostics\RelWithDebInfo\recomp_diagnostics_core.lib;shared\audio\RelWithDebInfo\recomp_audio_core.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64 /PDBALTPATH:SMB2USA-native.pdb</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <EnableUAC>false</EnableUAC>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/SMB2USA-native.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ProgramDataBaseFile>C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/RelWithDebInfo/SMB2USA-native.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\windows\recomp_utf8.manifest;</AdditionalManifestFiles>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --check-stamp-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\cmake.verify_globs;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\sources.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\nesrecomp-host\Release\NESRecomp.exe;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build\smb2-seeds.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_cart.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\recomp_ui.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --check-stamp-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\cmake.verify_globs;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\sources.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\nesrecomp-host\Release\NESRecomp.exe;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build\smb2-seeds.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_cart.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\recomp_ui.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --check-stamp-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\cmake.verify_globs;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\sources.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\nesrecomp-host\Release\NESRecomp.exe;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build\smb2-seeds.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_cart.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\recomp_ui.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --check-stamp-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FeatureSummary.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\InstallRequiredSystemLibraries.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Platform\WindowsPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\Super Mario Bros. 2 (USA) (Rev 1).nes;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeCXXCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeRCCompiler.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\4.4.4\CMakeSystem.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\cmake.verify_globs;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\sources.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\nesrecomp-host\Release\NESRecomp.exe;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build\smb2-seeds.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\game.toml;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildPaths.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesBuildProfile.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesGeneratedCodePolicy.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\cmake\NesSharedRuntime.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_barcode.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_cart.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_eeprom.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_fds_hle.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_nvram.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\common\nes_video_geometry.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\CMakeLists.txt;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cpu6502_decoder.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\cyc_codegen.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\game_config.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\main_nes.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\rom_parser.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.c;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\recompiler\src\toml.h;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\ppu_implementation.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\project.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config-version.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\external\SDL2\cmake\sdl2-config.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\recomp_net.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\known_devices.tsv;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\tools\cyc\prepare_project.py;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_gl.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_state_browser.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\cmake\recomp_ui_assets.cmake;C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\recomp_ui.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cpu6502.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cpu6502_interp.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_machine.c">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_mapper.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\vendor\emu2413\emu2413.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_ppu.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_apu.c">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(PreprocessorDefinitions);NESRECOMP_APU_OPERATION=1</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_palette.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_trace.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ring.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_run.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ramview.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_host.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_diagnostics.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_path_report.c">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(PreprocessorDefinitions);NESRECOMP_PATH_PPU_IS_DEFAULT=1;NESRECOMP_PATH_PPU_DEFAULT=NATIVE;NESRECOMP_PATH_APU_IS_DEFAULT=1;NESRECOMP_PATH_APU_DEFAULT=ON;NESRECOMP_PATH_WAIT_IS_DEFAULT=1;NESRECOMP_PATH_WAIT_DEFAULT=ON</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(PreprocessorDefinitions);NESRECOMP_PATH_PPU_IS_DEFAULT=1;NESRECOMP_PATH_PPU_DEFAULT=NATIVE;NESRECOMP_PATH_APU_IS_DEFAULT=1;NESRECOMP_PATH_APU_DEFAULT=ON;NESRECOMP_PATH_WAIT_IS_DEFAULT=1;NESRECOMP_PATH_WAIT_DEFAULT=ON</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(PreprocessorDefinitions);NESRECOMP_PATH_PPU_IS_DEFAULT=1;NESRECOMP_PATH_PPU_DEFAULT=NATIVE;NESRECOMP_PATH_APU_IS_DEFAULT=1;NESRECOMP_PATH_APU_DEFAULT=ON;NESRECOMP_PATH_WAIT_IS_DEFAULT=1;NESRECOMP_PATH_WAIT_DEFAULT=ON</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(PreprocessorDefinitions);NESRECOMP_PATH_PPU_IS_DEFAULT=1;NESRECOMP_PATH_PPU_DEFAULT=NATIVE;NESRECOMP_PATH_APU_IS_DEFAULT=1;NESRECOMP_PATH_APU_DEFAULT=ON;NESRECOMP_PATH_WAIT_IS_DEFAULT=1;NESRECOMP_PATH_WAIT_DEFAULT=ON</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_accuracycoin.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_overlay.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_host_extras_none.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_session.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_hooks.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_mod.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_cheat.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_replay.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_state.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_video.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_render.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_widescreen.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_function_hooks.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_savestate.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\rollback\nes_session_config.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_disk_none.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b01.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b08.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b1E.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b1F.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_runtime.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\crc32.c">
+      <ObjectFileName>$(IntDir)nesrecomp/runner/src/crc32.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_sdl.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_input.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_settings.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_chat.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_affinity.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_shader.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-presentation-core\src\sdl2.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_tcp.c">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_model.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_platform_sdl2.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_gl.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_input.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_files.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_debug.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\kb_profiles.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\pad_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_udp_port.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_cover.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_runtime_ui.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_runtime_settings.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_frame_blend.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_moderation.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_flash_guard.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_boot_timing.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_ng_capi.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_theme_overrides.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_assets_dir.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_launch_options.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_mod_text_path.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_i18n.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_mod_visibility.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_freetype.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_win32.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_flags.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\tinyfiledialogs.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\memcard_format.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_start_from.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_kb_profiles.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_pad_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_menu_provider.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_menu_provider_imgui.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\snes\snes_pad_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\n64\n64_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\n64\n64_pad_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\nes\nes_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\genesis\genesis_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\gb\gb_binds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\crc32.c">
+      <ObjectFileName>$(IntDir)recomp-ui/src/common/crc32.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\sha256.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\sha1.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\keybinds.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\ips_patch.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\backends\imgui\launcher_imgui.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\backends\imgui\runtime_ui_imgui.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_draw.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_tables.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_sdl2.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_opengl3.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_state_browser.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_sdlrenderer2.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_menu.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_launcher.c" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_imgui.cpp" />
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_state_ui.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\ZERO_CHECK.vcxproj">
+      <Project>{D7B983B0-C77A-356E-BFC3-CD71BD6B0076}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\audio\recomp_audio_core.vcxproj">
+      <Project>{E9E3857E-C19B-3A50-956E-2FAEE8E91EBA}</Project>
+      <Name>recomp_audio_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\diagnostics\recomp_diagnostics_core.vcxproj">
+      <Project>{7CB0343C-E41F-3B5C-9678-EAC1F6F0A0B5}</Project>
+      <Name>recomp_diagnostics_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\input\recomp_input_core.vcxproj">
+      <Project>{3910DE99-43EC-38A3-941B-F70702A36A79}</Project>
+      <Name>recomp_input_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\mod\recomp_mod_core.vcxproj">
+      <Project>{7CC0FA88-781E-374A-8238-42C37FE7449F}</Project>
+      <Name>recomp_mod_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\mod\recomp_mod_hash.vcxproj">
+      <Project>{CFE212CC-EAC7-36D2-B4C2-C59EC8511B35}</Project>
+      <Name>recomp_mod_hash</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\recomp-net-build\recomp_net.vcxproj">
+      <Project>{F270DCC4-A601-33EE-B238-13372B19E2D7}</Project>
+      <Name>recomp_net</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\persistence\recomp_persistence_core.vcxproj">
+      <Project>{A7BBF812-B665-38A4-A5ED-7D18F5E274DF}</Project>
+      <Name>recomp_persistence_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\shared\persistence\recomp_persistence_zlib.vcxproj">
+      <Project>{EC5825E2-C83F-3200-8140-2ECD4092E27D}</Project>
+      <Name>recomp_persistence_zlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\retcomm-rbengine-build\retcomm_rbengine.vcxproj">
+      <Project>{265FB40F-07A3-3BA0-BE48-778F4C4C249A}</Project>
+      <Name>retcomm_rbengine</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,3 @@
+C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host/CMakeFiles/NESRecomp.dir
+C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host/CMakeFiles/ALL_BUILD.dir
+C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/nesrecomp-host/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^C:\USERS\TYLER\DESKTOP\SUPER MARIO BROS. 2 RECOMP\NESRECOMP\LIB\RETCOMM-RBENGINE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp" "-BC:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current" --check-stamp-file "C:/Users/Tyler/Desktop/Super Mario Bros. 2 Recomp/build-current/retcomm-rbengine-build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

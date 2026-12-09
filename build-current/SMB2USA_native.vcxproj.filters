@@ -1,0 +1,334 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cpu6502.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cpu6502_interp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_machine.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_mapper.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\vendor\emu2413\emu2413.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_ppu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_apu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\hw_palette.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_trace.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ring.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_run.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ramview.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_host.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_diagnostics.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_path_report.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_accuracycoin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_overlay.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_host_extras_none.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_session.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_hooks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_mod.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_cheat.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_replay.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_state.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_video.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_render.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_widescreen.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_function_hooks.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_savestate.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\rollback\nes_session_config.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_disk_none.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b01.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b08.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b1E.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\build-current\cycle-SMB2USA_native\77e618008a610e5cd5ee\generated\game_cyc_b1F.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\mod_runtime.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\src\crc32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_sdl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_settings.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_chat.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_affinity.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_shader.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\external\shared-cores\recomp-presentation-core\src\sdl2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_tcp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_model.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_platform_sdl2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_gl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_files.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_debug.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\kb_profiles.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\pad_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_udp_port.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_cover.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_runtime_ui.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_runtime_settings.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_frame_blend.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_moderation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_flash_guard.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_boot_timing.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_ng_capi.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_theme_overrides.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_assets_dir.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_launch_options.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_mod_text_path.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_i18n.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\launcher_mod_visibility.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_freetype.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_win32.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\emoji\recomp_emoji_flags.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\tinyfiledialogs.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\memcard_format.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_start_from.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_kb_profiles.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_pad_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_menu_provider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\psx\psx_menu_provider_imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\snes\snes_pad_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\n64\n64_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\n64\n64_pad_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\nes\nes_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\genesis\genesis_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\consoles\gb\gb_binds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\crc32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\sha256.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\sha1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\keybinds.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\ips_patch.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\backends\imgui\launcher_imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\backends\imgui\runtime_ui_imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_draw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_tables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\imgui_widgets.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_sdl2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_opengl3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\common\recomp_state_browser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\recomp-ui\src\third_party\imgui\backends\imgui_impl_sdlrenderer2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_menu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_launcher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_ui_imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\nesrecomp\runner\cyc\cyc_state_ui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Tyler\Desktop\Super Mario Bros. 2 Recomp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1B29BB81-ACB3-34CE-8A84-4237DB1C1A1F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
