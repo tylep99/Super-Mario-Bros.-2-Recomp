@@ -4,7 +4,7 @@
 
 This project builds a native Windows version of **Super Mario Bros. 2 (USA, Rev 1)** with the cycle-accurate NESRecomp runtime. The port is an early baseline: native code has been generated from an initial route, while code outside the profiled set runs through the runtime interpreter. It has not been audited for a complete playthrough.
 
-RecompLauncher support is in progress. Its current release is an installer and is not yet a portable RecompLauncher download; the profile is included in the build output for the next portable release.
+RecompLauncher Easy Setup is supported in the Windows portable release. Select your own supported `.nes` ROM in RecompLauncher; it verifies the ROM and launches the game. The ROM is not included. You can also use the installer below.
 
 ## Install and play
 
@@ -39,7 +39,7 @@ From PowerShell in this project folder, run:
 .\build_setup.ps1
 ```
 
-This configures and builds the native game and then packages `setup.exe`. The game executable is written to `build\Release\SMB2USA.exe`; the installer is written to the project root. The launcher can find the project-root ROM when run from the build output folder.
+This configures and builds the native game and then packages `setup.exe` and a portable Windows zip at `build\Super-Mario-Bros-2-Recomp-v0.1.4-windows-x64.zip`. The zip contains the game files and `recomplauncher.json`; do not include your ROM in the release. The launcher executable is written to `build\Release\SMB2USA.exe`.
 
 To configure or build only the game manually:
 
