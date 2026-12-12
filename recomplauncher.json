@@ -1,0 +1,24 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Super Mario Bros. 2 (USA, Rev 1) Recomp",
+  "repo": "tylep99/Super-Mario-Bros.-2-Recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Your Super Mario Bros. 2 (USA, Rev 1) ROM (.nes)",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": ["nes"]
+        }
+      ],
+      "sha256": "7aaaf89257b1653b70104c6ac1539eafa87b714d38a2f118eb419bf6f67f1559"
+    }
+  ],
+  "start": {
+    "program": ["SMB2USA.exe"],
+    "args": ["{input:game}"]
+  }
+}
