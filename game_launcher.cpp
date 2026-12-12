@@ -74,7 +74,16 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
     }
     std::vector<std::wstring> arguments;
     if (argc > 1) {
-        for (int i = 1; i < argc; ++i) arguments.emplace_back(argv[i]);
+        // RecompLauncher supplies the player's ROM as the first argument.
+        // Preserve any additional launch options unchanged.
+        std::wstring rom = FullPath(argv[1]);
+        if (!IsFile(rom)) {
+            LocalFree(argv);
+            ShowError(L"The selected game ROM could not be found.");
+            return 1;
+        }
+        arguments.push_back(rom);
+        for (int i = 2; i < argc; ++i) arguments.emplace_back(argv[i]);
     } else {
         std::wstring rom = gameDir + L"\\" + kRomName;
         if (!IsFile(rom)) {

@@ -1,6 +1,10 @@
 # Super Mario Bros. 2 (USA, Rev 1) Recompilation
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 This project builds a native Windows version of **Super Mario Bros. 2 (USA, Rev 1)** with the cycle-accurate NESRecomp runtime. The port is an early baseline: native code has been generated from an initial route, while code outside the profiled set runs through the runtime interpreter. It has not been audited for a complete playthrough.
+
+RecompLauncher support is in progress. Its current release is an installer and is not yet a portable RecompLauncher download; the profile is included in the build output for the next portable release.
 
 ## Install and play
 
