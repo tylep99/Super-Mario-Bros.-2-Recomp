@@ -2,23 +2,35 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-This project builds a native Windows version of **Super Mario Bros. 2 (USA, Rev 1)** with the cycle-accurate NESRecomp runtime. The port is an early baseline: native code has been generated from an initial route, while code outside the profiled set runs through the runtime interpreter. It has not been audited for a complete playthrough.
+A native Windows recompilation of **Super Mario Bros. 2 (USA, Rev 1)** using the cycle-accurate NESRecomp runtime. This project includes a graphical launcher, an in-game menu, controller support, configurable controls and display settings, and runtime save-state support.
 
-RecompLauncher Easy Setup is supported in the Windows portable release. Select your own supported `.nes` ROM in RecompLauncher; it verifies the ROM and launches the game. The ROM is not included. You can also use the installer below.
+The recompilation is an early baseline, not a completed playthrough-verified port. Native code is generated from profiled game code; other code can run through the runtime interpreter. Only the USA Rev 1 ROM is supported by the current RecompLauncher profile.
 
 ## Install and play
 
-Run [`setup.exe`](setup.exe) and select your own `.nes` ROM when prompted. Setup verifies that the file is the supported USA Rev 1 revision, installs the game under `game`, copies the ROM there, and creates a desktop shortcut. The ROM is not included. Your source ROM stays where it is, and reinstalling preserves the existing `config.ini` and save files.
+**Install and launch the game through [RecompLauncher](https://recomplauncher.com) only.** Find this recomp in RecompLauncher and follow Easy Setup, selecting your own **Super Mario Bros. 2 (USA, Rev 1) `.nes` ROM** when prompted. RecompLauncher verifies the ROM and manages installation and updates.
 
-You can also launch `game\SMB2USA.exe` directly. The launcher starts `SMB2USA-native.exe` with the ROM beside it. Other regions and revisions are not supported by this build.
+The game ROM is not included. Use a copy you are legally entitled to use. Other regions, revisions, and file formats are not supported by the current profile. Do not run a separate installer or install from a portable ZIP; RecompLauncher is the supported player installation method.
+
+## Features
+
+- RecompLauncher Easy Setup for the supported USA Rev 1 `.nes` ROM.
+- Graphical pre-game launcher and in-game menu.
+- Keyboard and mouse navigation in menus.
+- Configurable Player 1 controls and controller assignment.
+- Fullscreen toggle in Display settings.
+- Save states and the runtime's state browser.
+- NES-specific controller and branding artwork in the UI.
 
 ## Controls and settings
 
-Use the keyboard or mouse to navigate the launcher and in-game menus. While playing, press **Escape** to open settings. Use the arrow keys to move, **Enter** to select, and **Escape** or **Backspace** to go back.
+Use the keyboard or mouse to navigate menus. In menus, use the arrow keys to move, **Enter** to select, and **Escape** or **Backspace** to go back. While playing, press **Escape** to open the in-game menu.
 
-The settings menu exposes Player 1 controls. Controllers also work in game and can be assigned under **Controls**. Under **Display**, choose **Fullscreen** to toggle fullscreen. Settings are stored in `config.ini` beside the installed game.
+Configure Player 1 controls and assign supported controllers under **Controls**. Toggle fullscreen under **Display**. The game stores its configuration and save data in its managed game installation; use RecompLauncher to install and update the game.
 
-## Build from source
+## Building from source
+
+This section is for developers. It is not an alternative player installation method.
 
 ### Requirements
 
@@ -26,26 +38,20 @@ The settings menu exposes Player 1 controls. Controllers also work in game and c
 - Visual Studio 2022 C++ Build Tools
 - CMake 3.20 or newer
 - Python 3.11 or newer
-- The NESRecomp source checkout in the `nesrecomp` folder
-- The supported Super Mario Bros. 2 (USA, Rev 1) ROM in the project root
+- The NESRecomp source checkout in the `nesrecomp` directory
+- Your own supported Super Mario Bros. 2 (USA, Rev 1) ROM
 
-The ROM is an input to generation and is not distributed by this project. Keep your own lawful copy of it.
+The ROM is an input to code generation and is not distributed by this project.
 
-### Build
+### Configure and build
 
-From PowerShell in this project folder, run:
-
-```powershell
-.\build_setup.ps1
-```
-
-This configures and builds the native game and then packages `setup.exe` and a portable Windows zip at `build\Super-Mario-Bros-2-Recomp-v0.1.4-windows-x64.zip`. The zip contains the game files and `recomplauncher.json`; do not include your ROM in the release. The launcher executable is written to `build\Release\SMB2USA.exe`.
-
-To configure or build only the game manually:
+From PowerShell in the project directory:
 
 ```powershell
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64
 cmake --build build --config Release --parallel
 ```
 
-CMake expects the ROM at `Super Mario Bros. 2 (USA) (Rev 1).nes` and NESRecomp at `nesrecomp`. Override `NESRECOMP_ROOT` or `NESRECOMP_ROM` at configure time if your checkouts or ROM are elsewhere.
+The game and launcher are built under `build\\Release`. CMake expects the ROM at `Super Mario Bros. 2 (USA) (Rev 1).nes` in the project root and NESRecomp at `nesrecomp`. Override `NESRECOMP_ROM` or `NESRECOMP_ROOT` at configure time if needed.
+
+The repository tracks some files under `build/`, including `build/smb2-seeds.txt`, which code generation reads. Do not delete or restore the whole `build/` directory from version control as a cleanup step. If CMake reports a cache path from another checkout, remove only the stale CMake cache data (`CMakeCache.txt` and `CMakeFiles`) in the affected build directory, then configure again from this project directory.
