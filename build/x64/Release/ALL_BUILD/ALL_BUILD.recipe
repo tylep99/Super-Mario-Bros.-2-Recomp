@@ -2,16 +2,16 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\x64\Release\ZERO_CHECK</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\x64\Release\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\Release\SMB2USA.exe</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\Release\SMB2USA.exe</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\Release\SMB2USA-native.exe</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\Release\SMB2USA-native.exe</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\x64\Release\ALL_BUILD</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\x64\Release\ALL_BUILD</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

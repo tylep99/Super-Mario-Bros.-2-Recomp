@@ -1,3 +1,0 @@
-C:/Games/Super Mario Bros 2 Recomp/build/setup/CMakeFiles/setup.dir
-C:/Games/Super Mario Bros 2 Recomp/build/setup/CMakeFiles/ALL_BUILD.dir
-C:/Games/Super Mario Bros 2 Recomp/build/setup/CMakeFiles/ZERO_CHECK.dir
