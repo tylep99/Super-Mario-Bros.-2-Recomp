@@ -1,7 +1,4 @@
 # CMake generation dependency list for this directory.
-C:/Games/Super Mario Bros 2 Recomp/build/CMakeFiles/cmake.verify_globs
-C:/Games/Super Mario Bros 2 Recomp/nesrecomp/external/shared-cores/recomp-persistence-core/CMakeLists.txt
-C:/Games/Super Mario Bros 2 Recomp/nesrecomp/external/shared-cores/recomp-persistence-core/cmake/BundledZlib.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/CTest.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/CTestUseLaunchers.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake
@@ -15,3 +12,6 @@ C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/FindZLIB.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake
 C:/Program Files/CMake/share/cmake-4.4/Modules/SelectLibraryConfigurations.cmake
+C:/Projects/Super Mario Bros. 2 Recomp/build/CMakeFiles/cmake.verify_globs
+C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/external/shared-cores/recomp-persistence-core/CMakeLists.txt
+C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/external/shared-cores/recomp-persistence-core/cmake/BundledZlib.cmake

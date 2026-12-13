@@ -2,13 +2,13 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\x64\Release\ZERO_CHECK</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\nesrecomp-host\x64\Release\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\nesrecomp-host\Release\NESRecomp.exe</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Games\Super Mario Bros 2 Recomp\build\nesrecomp-host\x64\Release\ALL_BUILD</FullPath>
+      <FullPath>C:\Projects\Super Mario Bros. 2 Recomp\build\nesrecomp-host\x64\Release\ALL_BUILD</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

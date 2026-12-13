@@ -11,16 +11,16 @@
   "identity": "captured after target link; dirty marks tracked source changes",
   "sources": {
     "title": {
-      "commit": null,
-      "dirty": null
+      "commit": "831036adc7842b2d7a4470b491b7d5c89f43ed2c",
+      "dirty": true
     },
     "engine": {
-      "commit": null,
-      "dirty": null
+      "commit": "34acec249e1c31b1f15b8aa82200fc401bf008bd",
+      "dirty": true
     },
     "launcher": {
-      "commit": null,
-      "dirty": null
+      "commit": "5c4af8d103678a9a21ed56abc5351fed6353cfd8",
+      "dirty": true
     }
   }
 }

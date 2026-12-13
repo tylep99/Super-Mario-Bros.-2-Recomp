@@ -1,8 +1,8 @@
-# Install script for directory: C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine
+# Install script for directory: C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files/SuperMarioBros2USARecomp")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/SuperMarioBros2USARecomp")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -34,23 +34,23 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/Debug/retcomm_rbengine.lib")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/Debug/retcomm_rbengine.lib")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/Release/retcomm_rbengine.lib")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/Release/retcomm_rbengine.lib")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/MinSizeRel/retcomm_rbengine.lib")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/MinSizeRel/retcomm_rbengine.lib")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/RelWithDebInfo/retcomm_rbengine.lib")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/RelWithDebInfo/retcomm_rbengine.lib")
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine/include/retcomm_rbengine")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine/include/retcomm_rbengine")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/install_local_manifest.txt"
+  file(WRITE "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

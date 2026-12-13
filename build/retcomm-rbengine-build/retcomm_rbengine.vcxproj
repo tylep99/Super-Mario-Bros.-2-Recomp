@@ -22,7 +22,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{D75587C2-9626-3978-84BE-A1464EB6B8D1}</ProjectGuid>
+    <ProjectGuid>{4B8B5A55-4A3A-39EC-A345-4270391D8C3C}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -59,27 +59,27 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">retcomm_rbengine.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">retcomm_rbengine</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">retcomm_rbengine.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">retcomm_rbengine</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">retcomm_rbengine.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">retcomm_rbengine</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">retcomm_rbengine.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">retcomm_rbengine</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -106,10 +106,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -122,8 +122,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -151,10 +151,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -167,8 +167,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -196,10 +196,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -212,8 +212,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Games/Super Mario Bros 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -240,10 +240,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;NESRECOMP_PPU_HLE=1;NESRECOMP_PPU_NATIVE=1;NESRECOMP_NATIVE_WAIT_LOOPS=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -255,11 +255,11 @@
     </Lib>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\CMakeLists.txt">
+    <CustomBuild Include="C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -267,12 +267,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -280,12 +280,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -293,12 +293,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Games/Super Mario Bros 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Games/Super Mario Bros 2 Recomp" "-BC:/Games/Super Mario Bros 2 Recomp/build" --check-stamp-file "C:/Games/Super Mario Bros 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/retcomm-rbengine-build/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -306,19 +306,19 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Games\Super Mario Bros 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\retcomm-rbengine-build\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\src\snap\rbe_snap_ring.c" />
-    <ClCompile Include="C:\Games\Super Mario Bros 2 Recomp\nesrecomp\lib\retcomm-rbengine\src\util\rbe_mono_ms.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\src\snap\rbe_snap_ring.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\nesrecomp\lib\retcomm-rbengine\src\util\rbe_mono_ms.c" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="C:\Games\Super Mario Bros 2 Recomp\build\ZERO_CHECK.vcxproj">
-      <Project>{2CDDC44A-26B7-3754-B840-6ED08A955DD8}</Project>
+    <ProjectReference Include="C:\Projects\Super Mario Bros. 2 Recomp\build\ZERO_CHECK.vcxproj">
+      <Project>{1BD0EDCD-5FDB-36A7-ACDD-FEAB9920F7DC}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
