@@ -28,9 +28,9 @@ Use the keyboard or mouse to navigate menus. In menus, use the arrow keys to mov
 
 Configure Player 1 controls and assign supported controllers under **Controls**. Toggle fullscreen under **Display**. The game stores its configuration and save data in its managed game installation; use RecompLauncher to install and update the game.
 
-## Building from source
+## Downloading and building from source
 
-This section is for developers. It is not an alternative player installation method.
+There is currently **no release-tab build that you can download and install directly**. The player release is distributed through RecompLauncher, and the project release package contains only the `build\\releases` folder. To build the project yourself, download the ZIP of the repository's `main` branch from GitHub and build it locally. This is a developer/source-build route, not a separate player installation method; use RecompLauncher to install and launch the game.
 
 ### Requirements
 
@@ -45,13 +45,13 @@ The ROM is an input to code generation and is not distributed by this project.
 
 ### Configure and build
 
-From PowerShell in the project directory:
+Download and extract the `main` branch source ZIP, make sure the NESRecomp checkout is present in `nesrecomp`, and put your supported ROM in the project root as `Super Mario Bros. 2 (USA) (Rev 1).nes`. From PowerShell in that directory, run:
 
 ```powershell
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64
 cmake --build build --config Release --parallel
 ```
 
-The game and launcher are built under `build\\Release`. CMake expects the ROM at `Super Mario Bros. 2 (USA) (Rev 1).nes` in the project root and NESRecomp at `nesrecomp`. Override `NESRECOMP_ROM` or `NESRECOMP_ROOT` at configure time if needed.
+The game and launcher are built under `build\\Release`. If your NESRecomp checkout or ROM is elsewhere, override `NESRECOMP_ROOT` or `NESRECOMP_ROM` at configure time.
 
 The repository tracks some files under `build/`, including `build/smb2-seeds.txt`, which code generation reads. Do not delete or restore the whole `build/` directory from version control as a cleanup step. If CMake reports a cache path from another checkout, remove only the stale CMake cache data (`CMakeCache.txt` and `CMakeFiles`) in the affected build directory, then configure again from this project directory.
