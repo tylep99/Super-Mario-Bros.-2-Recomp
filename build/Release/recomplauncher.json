@@ -3,7 +3,7 @@
   "format": 1,
   "name": "Super Mario Bros. 2 (USA, Rev 1) Recomp",
   "repo": "tylep99/Super-Mario-Bros.-2-Recomp",
-  "saves": ["{local}/super-mario-bros-2-recomp/saves"],
+  "saves": ["saves"],
   "inputs": [
     {
       "id": "game",
@@ -25,7 +25,7 @@
   "config": [
     {
       "format": "ini",
-      "file": [{"path": "{install}/config.ini"}]
+      "file": ["config.ini"]
     }
   ],
   "settings": [
@@ -45,7 +45,7 @@
       "label": "Fullscreen",
       "choices": [
         {"label": "Windowed", "set": {"Display/Fullscreen": 0}},
-        {"label": "Borderless", "set": {"fDisplay/Fullscreen": 1}},
+        {"label": "Borderless", "set": {"Display/Fullscreen": 1}},
         {"label": "Exclusive", "set": {"Display/Fullscreen": 2}}
       ]
     },
