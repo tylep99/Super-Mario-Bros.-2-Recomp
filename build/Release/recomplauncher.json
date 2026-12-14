@@ -24,7 +24,7 @@
   },
   "config": [
     {
-      "format": "ïni",
+      "format": "ini",
       "file": [{"path": "{install}/config.ini"}]
     }
   ],
