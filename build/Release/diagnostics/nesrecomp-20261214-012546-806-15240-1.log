@@ -1,0 +1,23 @@
+[diagnostics] session version=development revision=unknown pointer_bits=64 time=UTC backend=cycle
+[diagnostics] Windows pid=15240 minidump_handler=ready dbghelp=ready processors=20
+[diagnostics] CPU=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel SSE2=1
+[diagnostics] executable=SMB2USA-native.exe module_base=00007FF7268F0000
+[diagnostics] Windows version=10.0 build=19045
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=5
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] startup: entered main; initializing host
+[diagnostics] mod catalog ready game=smb2-usa-rev1 target_crc32=ca594ace
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] entering launcher
+[launcher] SDL runtime 2.30.0 (SDL-release-2.30.0-0-g859844eae)
+[rui] color emoji backend: directwrite; flags: bundled sheet
+[diagnostics] launcher returned action=1
+[diagnostics] launcher handoff result=1
+[diagnostics] exit code=0 frame=0 cycles=0 pc=0000
+[diagnostics] diagnostics stopped frame=0 cycles=0 pc=0000

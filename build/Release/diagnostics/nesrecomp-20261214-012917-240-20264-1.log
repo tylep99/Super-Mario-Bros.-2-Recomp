@@ -1,0 +1,46 @@
+[diagnostics] session version=development revision=unknown pointer_bits=64 time=UTC backend=cycle
+[diagnostics] Windows pid=20264 minidump_handler=ready dbghelp=ready processors=20
+[diagnostics] CPU=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel SSE2=1
+[diagnostics] executable=SMB2USA-native.exe module_base=00007FF7268F0000
+[diagnostics] Windows version=10.0 build=19045
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=5
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] startup: entered main; initializing host
+[diagnostics] mod catalog ready game=smb2-usa-rev1 target_crc32=ca594ace
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] entering launcher
+[launcher] SDL runtime 2.30.0 (SDL-release-2.30.0-0-g859844eae)
+[rui] color emoji backend: directwrite; flags: bundled sheet
+[diagnostics] PLAY: committing selected mods and verifying ROM
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] PLAY commit result=1
+[diagnostics] launcher returned action=0
+[diagnostics] launcher handoff result=0
+[diagnostics] settings scale=3 fullscreen=0 integer=0 linear=0 audio=1 volume=100 skip_launcher=0 view=0 SDL=2.30.0 platform=Windows
+[diagnostics] reading selected ROM
+[diagnostics] starting selected mod plugins
+ppu: implementation=NATIVE (build-fixed)
+[diagnostics] machine powered on mapper=4 native_prg_hash=9E35ED9C actual_prg_hash=9E35ED9C
+[diagnostics] initializing game presentation
+[diagnostics] game presentation ready
+[path] report startup
+[path] providers picture=NATIVE (engine default) audio=apu-operation (engine default) synthesis=legacy clock=native-intervals (engine default) wait=native-wait (engine default)
+[path] image mapper=4 region=ntsc cpu=recompiled+interpreter cartridge=stock cheats=0
+[path] picture unit=completed-picture-frames native=0 emulated=0 native_pct=0.000000 emulated_pct=0.000000
+[path] audio synthesis=emulated unit=synthesized-mono-samples native=0 emulated=0 native_pct=0.000000 emulated_pct=0.000000 scheduling=separate
+[path] prg_guards engine_default=on built=1 calls=0 rechecks=0 rejected=0 timing_samples=0 sampled_elapsed_ns=0 clock_errors=0 clock=host-monotonic-nanoseconds cost=unmeasured scope=modified-image-validation-only
+[path] fallbacks none
+[diagnostics] initializing SDL video/controllers/audio
+vsync available: disabled while fast-forwarding or uncapped
+[diagnostics] game window ready driver=windows renderer=direct3d flags=14 texture=256x240 displays=1
+[diagnostics] audio device=2 driver=wasapi rate=48000 device_rate=48000 bridge=recomp-audio-core game_controllers=0
+[replay] recording to C:/Projects/Super Mario Bros. 2 Recomp/build/Release/diagnostics/game-replay-20261214-122924-20264-NNNNNN.cycreplay (background writer; one hour or 256 MiB of checkpoints; attach every segment and sidecar, or ask for one bug-report file: TCP replay_report)
+[diagnostics] [replay] recording to C:/Projects/Super Mario Bros. 2 Recomp/build/Release/diagnostics/game-replay-20261214-122924-20264-NNNNNN.cycreplay (background writer; one hour or 256 MiB of checkpoints; attach every segment and sidecar, or ask for one bug-report file: TCP replay_report)
+[diagnostics] heartbeat frame=1 cycles=27394 pc=FF5D
+[cyc ui] f=40 menu open
