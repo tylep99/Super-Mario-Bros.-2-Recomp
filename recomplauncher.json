@@ -3,6 +3,7 @@
   "format": 1,
   "name": "Super Mario Bros. 2 (USA, Rev 1) Recomp",
   "repo": "tylep99/Super-Mario-Bros.-2-Recomp",
+  "saves": ["{local}/super-mario-bros-2-recomp/saves"],
   "inputs": [
     {
       "id": "game",
