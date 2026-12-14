@@ -1,6 +1,6 @@
 # Super Mario Bros. 2 (USA, Rev 1) Recompilation
 
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<a href="https://recomplauncher.com/game/super-mario-bros-2-recomp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
 A native Windows recompilation of **Super Mario Bros. 2 (USA, Rev 1)** using the cycle-accurate NESRecomp runtime. This project includes a graphical launcher, an in-game menu, controller support, configurable controls and display settings, and runtime save-state support.
 
