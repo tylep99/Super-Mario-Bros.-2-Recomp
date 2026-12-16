@@ -1,0 +1,3 @@
+[submodule "rl-achievements"]
+	path = rl-achievements
+	url = https://github.com/elripalda/RecompAchievements
