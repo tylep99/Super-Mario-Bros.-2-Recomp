@@ -1,9 +1,9 @@
 set(CYC_PROJECT_SOURCES
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc.c]=]
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc_b01.c]=]
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc_b08.c]=]
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc_b1E.c]=]
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc_b1F.c]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc.c]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc_b01.c]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc_b08.c]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc_b1E.c]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc_b1F.c]=]
 )
 set(CYC_PROJECT_DEPENDS
   [=[C:/Projects/Super Mario Bros. 2 Recomp/Super Mario Bros. 2 (USA) (Rev 1).nes]=]
@@ -36,5 +36,5 @@ set(CYC_PROJECT_INPUT_DEVICE
 set(CYC_PROJECT_FDS_BIOS
 )
 set(CYC_PROJECT_CODE_MAP
-  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f61482b1fce8b108f534/generated/game_cyc_code.txt]=]
+  [=[C:/Projects/Super Mario Bros. 2 Recomp/build/cycle-SMB2USA_native/f695602233bc4dfc11c2/generated/game_cyc_code.txt]=]
 )

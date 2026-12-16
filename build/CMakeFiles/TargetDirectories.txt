@@ -3,6 +3,9 @@ C:/Projects/Super Mario Bros. 2 Recomp/build/CMakeFiles/SMB2USA.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/CMakeFiles/INSTALL.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/CMakeFiles/ALL_BUILD.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/CMakeFiles/ZERO_CHECK.dir
+C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/rl_achievements.dir
+C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/INSTALL.dir
+C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/ALL_BUILD.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/shared/mod/CMakeFiles/recomp_mod_hash.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/shared/mod/CMakeFiles/recomp_mod_core.dir
 C:/Projects/Super Mario Bros. 2 Recomp/build/shared/mod/CMakeFiles/INSTALL.dir

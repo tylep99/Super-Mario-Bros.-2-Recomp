@@ -1,0 +1,10 @@
+format_version = 1
+
+[[package]]
+id = "nesrecomp.developer.replay"
+version = "1.0.0"
+
+[[feature]]
+package_id = "nesrecomp.developer.replay"
+id = "replay-capture"
+enabled = true
