@@ -294,6 +294,18 @@ RECOMP_UI_ROOT:PATH=C:/Projects/Super Mario Bros. 2 Recomp/recomp-ui
 //Build recomp-ui against SDL3 instead of the SDL2 fallback
 RECOMP_UI_SDL3:BOOL=OFF
 
+//Recomp Achievements SDK checkout
+RL_ACHIEVEMENTS_ROOT:PATH=C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk
+
+//Build the RetroAchievements part (rl_retroachievements.h)
+RL_ACH_RETROACHIEVEMENTS:BOOL=OFF
+
+//Build the samples in samples/
+RL_ACH_SAMPLES:BOOL=OFF
+
+//Build the tests
+RL_ACH_TESTS:BOOL=OFF
+
 //Build example programs
 RNET_BUILD_EXAMPLES:BOOL=OFF
 
@@ -412,6 +424,15 @@ retcomm_rbengine_IS_TOP_LEVEL:STATIC=OFF
 //Value Computed by CMake
 retcomm_rbengine_SOURCE_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/nesrecomp/lib/retcomm-rbengine
 
+//Value Computed by CMake
+rl_achievements_BINARY_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements
+
+//Value Computed by CMake
+rl_achievements_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+rl_achievements_SOURCE_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk
+
 
 ########################
 # INTERNAL cache entries
@@ -510,7 +531,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MT
 CMAKE_MT-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=8
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=9
 //Platform information initialized
 CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
 //noop for ranlib
