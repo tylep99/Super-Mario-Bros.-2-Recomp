@@ -15,6 +15,9 @@
           "extensions": ["nes"]
         }
       ],
+      "dumps": [
+        {"name": "USA", "size": 262160, "crc32": "dea55f53"}
+      ],
       "sha256": "7aaaf89257b1653b70104c6ac1539eafa87b714d38a2f118eb419bf6f67f1559"
     }
   ],
@@ -92,6 +95,14 @@
         "step": 5,
         "format": "%d"
       }
+    },
+    {
+      "id": "skip-launcher",
+      "label": "Skip Launcher On Boot",
+      "choices": [
+        {"label": "Off", "set": {"Launcher/SkipLauncher": "0"}},
+        {"label": "On", "set": {"Launcher/SkipLauncher": "1"}}
+      ]
     }
   ]
 }
