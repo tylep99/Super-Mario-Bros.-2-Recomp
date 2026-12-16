@@ -5,7 +5,7 @@ set(NESRECOMP_ROM "${CMAKE_CURRENT_SOURCE_DIR}/Super Mario Bros. 2 (USA) (Rev 1)
 include("${NESRECOMP_ROOT}/runner/cyc/project.cmake")
 
 # Recomp Achievements SDK
-set(RL_ACHIEVEMENTS_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/rl-achievements" CACHE PATH "Recomp Achievements SDK checkout")
+set(RL_ACHIEVEMENTS_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/rl-achievements/sdk" CACHE PATH "Recomp Achievements SDK checkout")
 if(EXISTS "${RL_ACHIEVEMENTS_ROOT}/CMakeLists.txt")
     add_subdirectory("${RL_ACHIEVEMENTS_ROOT}" "${CMAKE_BINARY_DIR}/rl-achievements")
 endif()
