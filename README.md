@@ -15,6 +15,7 @@ The game ROM is not included. Use a copy you are legally entitled to use. Other 
 ## Features
 
 - RecompLauncher Easy Setup for the supported USA Rev 1 `.nes` ROM.
+- Recomp Achievements support for event-based achievements, Beaten and Mastered progress, and leaderboards as lists are published for the game.
 - Graphical pre-game launcher and in-game menu.
 - Keyboard and mouse navigation in menus.
 - Configurable Player 1 controls and controller assignment.
