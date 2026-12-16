@@ -80,8 +80,18 @@ static uint32_t nes_read_memory(uint32_t address, uint8_t* buffer, uint32_t num_
 
 /* Static state */
 static bool s_initialized = false;
+static uint32_t s_frames = 0;
+static bool s_ten_seconds_fired = false;
 static const char* s_game_id = "super-mario-bros-2-recomp";
 static const char* s_version = "1.0.0";
+
+/* Local stand-ins until a hosted list exists. They only fire when the SDK is in
+ * Test Mode (RL_ACH_TEST pointing at achievements-test.json); with no launcher
+ * and no test list, the SDK discards them. */
+static void fire_test_event(const char* name)
+{
+    if (s_initialized) rl_ach_event(name);
+}
 
 /* Called once at power-on, before first frame */
 static void power_on(void* ctx)
@@ -99,15 +109,30 @@ static void power_on(void* ctx)
          * Events will be discarded but calls are safe. */
     }
     s_initialized = true;
+    fire_test_event("test_power_on");
 }
 
 /* Called once per emulated frame, after cyc_run_frame() */
 static void frame_end(void* ctx)
 {
     (void)ctx;
-    if (s_initialized) {
-        rl_ach_frame();
+    if (!s_initialized) return;
+    rl_ach_frame();
+    /* ~10 seconds at the NES frame rate. */
+    if (!s_ten_seconds_fired && ++s_frames >= 600) {
+        s_ten_seconds_fired = true;
+        fire_test_event("test_ten_seconds");
     }
+}
+
+/* A loaded state brings the game in partway, so the SDK marks unlocks right
+ * after it as Casual. The test event confirms the hook is reached. */
+static void state_loaded(void* ctx)
+{
+    (void)ctx;
+    if (!s_initialized) return;
+    rl_ach_save_loaded();
+    fire_test_event("test_state_loaded");
 }
 
 /* Optional: Event trigger for mods/hooks to fire event-based achievements.
@@ -151,6 +176,7 @@ void achievements_set_casual(const char* reason)
 static const CycHostExtras EXTRAS = {
     .power_on = power_on,
     .frame_end = frame_end,
+    .state_loaded = state_loaded,
 };
 
 const CycHostExtras* cyc_host_extras(void)
