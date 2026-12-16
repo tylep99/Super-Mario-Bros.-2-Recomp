@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "game": "super-mario-bros-2-recomp",
+  "source": "events",
+  "console": "nes",
+  "versions": ">=1.0.0",
+  "achievements": [
+    {"id": 1, "title": "Power On", "description": "The console finished powering on.", "points": 5, "type": "progression", "event": "test_power_on"},
+    {"id": 2, "title": "A Few Frames In", "description": "Play for about ten seconds.", "points": 5, "event": "test_ten_seconds"},
+    {"id": 3, "title": "State Loaded", "description": "Load a save state.", "points": 10, "event": "test_state_loaded"}
+  ]
+}
