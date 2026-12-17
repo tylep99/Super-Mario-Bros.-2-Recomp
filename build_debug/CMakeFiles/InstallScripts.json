@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/rl-achievements/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/shared/mod/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/shared/persistence/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/shared/input/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/shared/diagnostics/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/shared/audio/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/recomp-net-build/cmake_install.cmake",
+		"C:/Projects/Super Mario Bros. 2 Recomp/build_debug/retcomm-rbengine-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
