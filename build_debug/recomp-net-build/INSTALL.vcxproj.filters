@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\Super Mario Bros. 2 Recomp\build_debug\CMakeFiles\fc8ddaad73cf0b1d819bba922b51aad2\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{226E48E0-4881-3AA6-BA15-7F8671A5482E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

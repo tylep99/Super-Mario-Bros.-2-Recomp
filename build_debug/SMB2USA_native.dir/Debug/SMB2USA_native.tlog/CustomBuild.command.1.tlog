@@ -1,0 +1,10 @@
+^C:\PROJECTS\SUPER MARIO BROS. 2 RECOMP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build_debug" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build_debug/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
