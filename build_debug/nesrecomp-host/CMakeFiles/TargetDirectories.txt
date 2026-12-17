@@ -1,3 +1,0 @@
-C:/Projects/Super Mario Bros. 2 Recomp/build_debug/nesrecomp-host/CMakeFiles/NESRecomp.dir
-C:/Projects/Super Mario Bros. 2 Recomp/build_debug/nesrecomp-host/CMakeFiles/ALL_BUILD.dir
-C:/Projects/Super Mario Bros. 2 Recomp/build_debug/nesrecomp-host/CMakeFiles/ZERO_CHECK.dir
