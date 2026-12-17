@@ -2,3 +2,8 @@
 output_prefix = "smb2_usa_rev1"
 cycle_accurate = true
 cycle_seed_file = "build/smb2-seeds.txt"
+
+[[mod_function_hook]]
+id = "smb2.action_event"
+addr = 0x8038
+bytes = "A9 42 A2 82 A0 A8 20 C8"
