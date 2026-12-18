@@ -11,7 +11,7 @@ if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 Copy-Item (Join-Path $root 'recomplauncher.json') (Join-Path $root 'build\Release\recomplauncher.json') -Force
 
 $portableDir = Join-Path $root 'build\portable\Super Mario Bros. 2 Recomp'
-$portableZip = Join-Path $root 'build\Super-Mario-Bros-2-Recomp-v0.1.4-windows-x64.zip'
+$portableZip = Join-Path $root 'build\Super-Mario-Bros-2-Recomp-v0.3.5-windows-x64.zip'
 if (Test-Path $portableDir) { Remove-Item $portableDir -Recurse -Force }
 New-Item -ItemType Directory -Path $portableDir -Force | Out-Null
 Copy-Item (Join-Path $root 'build\Release\*') $portableDir -Recurse -Force
