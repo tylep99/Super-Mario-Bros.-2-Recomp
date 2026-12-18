@@ -1,10 +1,73 @@
 {
   "format": 1,
-  "game": "super-mario-bros-2-recomp",
+  "game": "smb2-usa-rev1",
   "source": "events",
   "console": "nes",
   "versions": ">=0.3.5",
   "achievements": [
-    {"id": 1, "title": "Jump Man", "description": "Character jumped.", "points": 5, "type": "progression", "event": "jump-test"}
+    {
+      "id": 1,
+      "title": "The Subcon Adventure",
+      "description": "Complete World 1",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-1"
+    },
+    {
+      "id": 2,
+      "title": "Through the Desert",
+      "description": "Complete World 2",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-2"
+    },
+    {
+      "id": 3,
+      "title": "A Frozen Journey",
+      "description": "Complete World 3",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-3"
+    },
+    {
+      "id": 4,
+      "title": "Trouble in the Woods",
+      "description": "Complete World 4",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-4"
+    },
+    {
+      "id": 5,
+      "title": "Into the Clouds",
+      "description": "Complete World 5",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-5"
+    },
+    {
+      "id": 6,
+      "title": "The Final Stretch",
+      "description": "Complete World 6",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-6"
+    },
+    {
+      "id": 7,
+      "title": "Wart's Last Stand",
+      "description": "Defeat Wart and complete the game",
+      "points": 50,
+      "type": "win_condition",
+      "event": "beat-world-7"
+    },
+    {
+      "id": 8,
+      "title": "Just Getting Started",
+      "description": "Defeat Birdo at the end of World 1",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-1-1"
+    }
   ]
 }
