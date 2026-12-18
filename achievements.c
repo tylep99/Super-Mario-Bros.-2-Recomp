@@ -14,11 +14,12 @@ enum {
     ACH_WORLD_5       = 1u << 4,
     ACH_WORLD_6       = 1u << 5,
     ACH_WORLD_7       = 1u << 6,
-    ACH_CLEAR_MARIO   = 1u << 7,
-    ACH_CLEAR_PEACH   = 1u << 8,
-    ACH_CLEAR_TOAD    = 1u << 9,
-    ACH_CLEAR_LUIGI   = 1u << 10,
-    ACH_ALL_REQUIRED  = (1u << 11) - 1u, /* All 11 bits set (0x07FF) */
+    ACH_1_1           = 1u << 7,
+    ACH_CLEAR_MARIO   = 1u << 8,
+    ACH_CLEAR_PEACH   = 1u << 9,
+    ACH_CLEAR_TOAD    = 1u << 10,
+    ACH_CLEAR_LUIGI   = 1u << 11,
+    ACH_ALL_REQUIRED  = (1u << 12) - 1u, /* All 12 bits set (0x07FF) */
     ACH_PLATINUM_SENT = 1u << 31
 };
 
@@ -102,6 +103,10 @@ static void on_frame_end(void *ctx) {
                 trigger_event(ACH_WORLD_5, "beat-world-5");
             } else if (world == 0x06 && prev.world == 0x05 && stage == 0x12 && prev.stage == 0x11) {
                 trigger_event(ACH_WORLD_6, "beat-world-6");
+            }
+
+            if (stage == 0x01 && prev.stage == 0x00) {
+                trigger_event(ACH_1_1, "beat-1-1");
             }
 
             /* World 7 / Wart defeat */
