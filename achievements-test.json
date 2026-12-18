@@ -68,6 +68,46 @@
       "points": 10,
       "type": "progression",
       "event": "beat-1-1"
-    }
+    },
+    {
+    "id": 9,
+    "title": "Mario's Moment",
+    "description": "Complete any level as Mario",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-mario"
+  },
+  {
+    "id": 9,
+    "title": "Luigi's Leap",
+    "description": "Complete any level as Luigi",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-luigi"
+  },
+  {
+    "id": 10,
+    "title": "Peach's Power",
+    "description": "Complete any level as Princess Peach",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-princess"
+  },
+  {
+    "id": 11,
+    "title": "Toad's Strength",
+    "description": "Complete any level as Toad",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-toad"
+  },
+  {
+    "id": 12,
+    "title": "Subcon Legend",
+    "description": "Unlock every other achievement.",
+    "points": 50,
+    "type": "standard",
+    "event": "all-achievements"
+  }
   ]
 }
