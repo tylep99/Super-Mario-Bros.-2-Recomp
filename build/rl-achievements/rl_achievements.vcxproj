@@ -78,8 +78,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -104,10 +103,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;RC_DISABLE_LUA;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -120,8 +119,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -130,9 +128,9 @@
       </ExceptionHandling>
       <FloatingPointModel></FloatingPointModel>
       <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
-      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
       <MinimalRebuild></MinimalRebuild>
-      <Optimization>MinSpace</Optimization>
+      <Optimization>MaxSpeed</Optimization>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
@@ -147,10 +145,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;RC_DISABLE_LUA;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -163,8 +161,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -190,10 +187,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;RC_DISABLE_LUA;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -206,8 +203,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /experimental:deterministic "/pathmap:C:/Projects/Super Mario Bros. 2 Recomp=."</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -219,7 +215,7 @@
       <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
       <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
       <MinimalRebuild></MinimalRebuild>
-      <Optimization>MinSpace</Optimization>
+      <Optimization>MaxSpeed</Optimization>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
@@ -232,10 +228,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;RC_DISABLE_LUA;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\include;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src;C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -247,9 +243,9 @@
     </Lib>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\CMakeLists.txt">
+    <CustomBuild Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -262,7 +258,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\rl-achievements\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -275,7 +271,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\rl-achievements\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -288,7 +284,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Projects\Super Mario Bros. 2 Recomp\build\rl-achievements\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -304,29 +300,29 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\src\rl_achievements.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\src\rl_ra.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\src\rl_ra_http.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\cjson\cJSON.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_alloc.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_condition.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_condset.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_consoleinfo.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_format.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_lboard.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_memref.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_operand.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_richpresence.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_runtime.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_runtime_progress.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_trigger.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_typed_value.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_validate.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\runtime\rc_value.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\util\md5.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\util\rc_compat.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\util\rc_util.c" />
-    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\sdk\third_party\rcheevos\src\util\rc_version.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\src\rl_achievements.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\src\rl_ra.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\src\rl_ra_http.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\cjson\cJSON.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_alloc.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_condition.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_condset.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_consoleinfo.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_format.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_lboard.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_memref.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_operand.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_richpresence.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_runtime.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_runtime_progress.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_trigger.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_typed_value.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_validate.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\runtime\rc_value.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\util\md5.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\util\rc_compat.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\util\rc_util.c" />
+    <ClCompile Include="C:\Projects\Super Mario Bros. 2 Recomp\rl-achievements\third_party\rcheevos\src\util\rc_version.c" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

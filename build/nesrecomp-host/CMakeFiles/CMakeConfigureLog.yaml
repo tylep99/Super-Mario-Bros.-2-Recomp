@@ -7,7 +7,7 @@ events:
       - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      The system is: Windows - 10.0.19045 - AMD64
+      The system is: Windows - 10.0.26300 - AMD64
   -
     kind: "find-v1"
     backtrace:
@@ -35,38 +35,35 @@ events:
     found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -76,16 +73,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "message-v1"
     backtrace:
@@ -102,7 +92,7 @@ events:
       The output was:
       0
       MSBuild version 17.14.60+43b635718 for .NET Framework
-      Build started 13/12/2026 10:58:35 PM.
+      Build started 18/12/2026 1:09:11 PM.
       
       Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\4.4.4\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -131,7 +121,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.48
+      Time Elapsed 00:00:00.55
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -164,10 +154,6 @@ events:
       - "link"
     candidate_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -201,45 +187,42 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
     searched_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
     found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -249,16 +232,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "find-v1"
     backtrace:
@@ -282,10 +258,6 @@ events:
       - "lld-link"
     candidate_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -319,24 +291,12 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
     searched_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
-      - "C:/Users/Tyler/bin/lld-link.com"
-      - "C:/Users/Tyler/bin/lld-link.exe"
-      - "C:/Users/Tyler/bin/lld-link"
-      - "C:/Program Files/Git/ucrt64/bin/lld-link.com"
-      - "C:/Program Files/Git/ucrt64/bin/lld-link.exe"
-      - "C:/Program Files/Git/ucrt64/bin/lld-link"
-      - "C:/Program Files/Git/usr/local/bin/lld-link.com"
-      - "C:/Program Files/Git/usr/local/bin/lld-link.exe"
-      - "C:/Program Files/Git/usr/local/bin/lld-link"
-      - "C:/Program Files/Git/usr/bin/lld-link.com"
-      - "C:/Program Files/Git/usr/bin/lld-link.exe"
-      - "C:/Program Files/Git/usr/bin/lld-link"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
@@ -436,47 +396,44 @@ events:
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/lld-link.com"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/lld-link.exe"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/lld-link"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.com"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.exe"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link"
-      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.com"
-      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.exe"
-      - "C:/Program Files/Git/usr/bin/core_perl/lld-link"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/lld-link.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/lld-link.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/lld-link"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/lld-link.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/lld-link.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/lld-link"
     found: false
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -486,16 +443,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "find-v1"
     backtrace:
@@ -517,10 +467,6 @@ events:
       - "link"
     candidate_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -554,45 +500,42 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
     searched_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
     found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -602,16 +545,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "find-v1"
     backtrace:
@@ -633,10 +569,6 @@ events:
       - "mt"
     candidate_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -670,24 +602,12 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
     searched_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
-      - "C:/Users/Tyler/bin/mt.com"
-      - "C:/Users/Tyler/bin/mt.exe"
-      - "C:/Users/Tyler/bin/mt"
-      - "C:/Program Files/Git/ucrt64/bin/mt.com"
-      - "C:/Program Files/Git/ucrt64/bin/mt.exe"
-      - "C:/Program Files/Git/ucrt64/bin/mt"
-      - "C:/Program Files/Git/usr/local/bin/mt.com"
-      - "C:/Program Files/Git/usr/local/bin/mt.exe"
-      - "C:/Program Files/Git/usr/local/bin/mt"
-      - "C:/Program Files/Git/usr/bin/mt.com"
-      - "C:/Program Files/Git/usr/bin/mt.exe"
-      - "C:/Program Files/Git/usr/bin/mt"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.com"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.exe"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt"
@@ -787,47 +707,44 @@ events:
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/mt.com"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/mt.exe"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/mt"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/mt.com"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/mt.exe"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/mt"
-      - "C:/Program Files/Git/usr/bin/core_perl/mt.com"
-      - "C:/Program Files/Git/usr/bin/core_perl/mt.exe"
-      - "C:/Program Files/Git/usr/bin/core_perl/mt"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/mt.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/mt.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/mt"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/mt.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/mt.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/mt"
     found: false
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -837,16 +754,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "find-v1"
     backtrace:
@@ -868,10 +778,6 @@ events:
       - "lib"
     candidate_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -905,45 +811,42 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
     searched_directories:
       - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
     found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -953,16 +856,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
   -
     kind: "find-v1"
     backtrace:
@@ -986,10 +882,6 @@ events:
     names:
       - "rc"
     candidate_directories:
-      - "C:/Users/Tyler/bin/"
-      - "C:/Program Files/Git/ucrt64/bin/"
-      - "C:/Program Files/Git/usr/local/bin/"
-      - "C:/Program Files/Git/usr/bin/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
@@ -1023,8 +915,8 @@ events:
       - "C:/Users/Tyler/AppData/Roaming/npm/"
       - "C:/Users/Tyler/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/"
-      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/"
       - "C:/Program Files/bin/"
       - "C:/Program Files/sbin/"
       - "C:/Program Files/"
@@ -1038,18 +930,6 @@ events:
       - "C:/Program Files (x86)/NESRecomp/sbin/"
       - "C:/Program Files (x86)/NESRecomp/"
     searched_directories:
-      - "C:/Users/Tyler/bin/rc.com"
-      - "C:/Users/Tyler/bin/rc.exe"
-      - "C:/Users/Tyler/bin/rc"
-      - "C:/Program Files/Git/ucrt64/bin/rc.com"
-      - "C:/Program Files/Git/ucrt64/bin/rc.exe"
-      - "C:/Program Files/Git/ucrt64/bin/rc"
-      - "C:/Program Files/Git/usr/local/bin/rc.com"
-      - "C:/Program Files/Git/usr/local/bin/rc.exe"
-      - "C:/Program Files/Git/usr/local/bin/rc"
-      - "C:/Program Files/Git/usr/bin/rc.com"
-      - "C:/Program Files/Git/usr/bin/rc.exe"
-      - "C:/Program Files/Git/usr/bin/rc"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.com"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.exe"
       - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc"
@@ -1149,12 +1029,12 @@ events:
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/rc.com"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/rc.exe"
       - "C:/Users/Tyler/AppData/Local/Programs/LumaLink/rc"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/rc.com"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/rc.exe"
-      - "C:/Program Files/Git/usr/bin/vendor_perl/rc"
-      - "C:/Program Files/Git/usr/bin/core_perl/rc.com"
-      - "C:/Program Files/Git/usr/bin/core_perl/rc.exe"
-      - "C:/Program Files/Git/usr/bin/core_perl/rc"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/rc.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/rc.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/DSCModules/rc"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/rc.com"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/rc.exe"
+      - "C:/Users/Tyler/AppData/Local/PowerToys/bin/rc"
       - "C:/Program Files/bin/rc.com"
       - "C:/Program Files/bin/rc.exe"
       - "C:/Program Files/bin/rc"
@@ -1194,38 +1074,35 @@ events:
     found: false
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\Tyler\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\local\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\Program Files\\Git\\usr\\bin"
-        - "C:\\Users\\Tyler\\bin"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
         - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Windows\\system32"
         - "C:\\Windows"
         - "C:\\Windows\\System32\\Wbem"
-        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\Windows\\System32\\OpenSSH"
-        - "C:\\Program Files\\Tailscale"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Tailscale\\"
         - "C:\\Program Files\\Apollo"
         - "C:\\Program Files\\Apollo\\tools"
         - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
         - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\nodejs"
+        - "C:\\Program Files\\nodejs\\"
         - "C:\\Program Files\\CMake\\bin"
         - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\dotnet"
+        - "C:\\Program Files\\dotnet\\"
         - "C:\\Users\\Tyler\\.grok\\bin"
         - "C:\\Users\\Tyler\\.pi\\agent\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin"
         - "C:\\Users\\Tyler\\.local\\bin"
         - "C:\\Users\\Tyler\\.cargo\\bin"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\Tyler\\AppData\\Local\\hermes\\bin"
         - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
@@ -1235,16 +1112,9 @@ events:
         - "C:\\Users\\Tyler\\AppData\\Roaming\\npm"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
         - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\LumaLink"
-        - "C:\\Users\\Tyler\\AppData\\Local\\Programs\\Python\\Python312"
-        - "C:\\Program Files\\nodejs"
-        - "C:\\Program Files\\Git\\ucrt64\\bin"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
-        - "C:\\WINDOWS\\System32\\OpenSSH"
-        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
-        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+        - "C:\\Users\\Tyler\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\DSCModules\\"
+        - "C:\\Users\\Tyler\\AppData\\Local\\PowerToys\\bin\\"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NESRecomp"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
@@ -1260,8 +1130,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs"
-      binary: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs"
+      source: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4"
+      binary: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
       CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -1270,39 +1140,39 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs'
+        Change Dir: 'C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_17310.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_23cb1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.60+43b635718 for .NET Framework
-        Build started 13/12/2026 10:58:36 PM.
+        Build started 18/12/2026 1:09:12 PM.
         
-        Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\cmTC_17310.vcxproj" on node 1 (default targets).
+        Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\cmTC_23cb1.vcxproj" on node 1 (default targets).
         PrepareForBuild:
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\Debug\\".
-          Creating directory "cmTC_17310.dir\\Debug\\cmTC_17310.tlog\\".
+          Creating directory "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\Debug\\".
+          Creating directory "cmTC_23cb1.dir\\Debug\\cmTC_23cb1.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_17310.dir\\Debug\\cmTC_17310.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_17310.dir\\Debug\\cmTC_17310.tlog\\unsuccessfulbuild".
+          Creating "cmTC_23cb1.dir\\Debug\\cmTC_23cb1.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_23cb1.dir\\Debug\\cmTC_23cb1.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_17310.dir\\Debug\\\\" /Fd"cmTC_17310.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_23cb1.dir\\Debug\\\\" /Fd"cmTC_23cb1.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35230 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_17310.dir\\Debug\\\\" /Fd"cmTC_17310.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_23cb1.dir\\Debug\\\\" /Fd"cmTC_23cb1.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\Debug\\cmTC_17310.exe" /INCREMENTAL /ILK:"cmTC_17310.dir\\Debug\\cmTC_17310.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs/Debug/cmTC_17310.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs/Debug/cmTC_17310.lib" /MACHINE:X64  /machine:x64 cmTC_17310.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_17310.vcxproj -> C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\Debug\\cmTC_17310.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\Debug\\cmTC_23cb1.exe" /INCREMENTAL /ILK:"cmTC_23cb1.dir\\Debug\\cmTC_23cb1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4/Debug/cmTC_23cb1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4/Debug/cmTC_23cb1.lib" /MACHINE:X64  /machine:x64 cmTC_23cb1.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_23cb1.vcxproj -> C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\Debug\\cmTC_23cb1.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_17310.dir\\Debug\\cmTC_17310.tlog\\unsuccessfulbuild".
-          Touching "cmTC_17310.dir\\Debug\\cmTC_17310.tlog\\cmTC_17310.lastbuildstate".
-        Done Building Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\cmTC_17310.vcxproj" (default targets).
+          Deleting file "cmTC_23cb1.dir\\Debug\\cmTC_23cb1.tlog\\unsuccessfulbuild".
+          Touching "cmTC_23cb1.dir\\Debug\\cmTC_23cb1.tlog\\cmTC_23cb1.lastbuildstate".
+        Done Building Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\cmTC_23cb1.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.46
+        Time Elapsed 00:00:00.68
         
       exitCode: 0
   -
@@ -1315,7 +1185,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-lpp4cs\\Debug\\cmTC_17310.exe" /INCREMENTAL /ILK:"cmTC_17310.dir\\Debug\\cmTC_17310.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs/Debug/cmTC_17310.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-lpp4cs/Debug/cmTC_17310.lib" /MACHINE:X64  /machine:x64 cmTC_17310.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe]
+        link line: [  C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-a9n3u4\\Debug\\cmTC_23cb1.exe" /INCREMENTAL /ILK:"cmTC_23cb1.dir\\Debug\\cmTC_23cb1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4/Debug/cmTC_23cb1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-a9n3u4/Debug/cmTC_23cb1.lib" /MACHINE:X64  /machine:x64 cmTC_23cb1.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe]
         linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe 
         implicit libs: []
         implicit objs: []
@@ -1345,8 +1215,8 @@ events:
     checks:
       - "Performing Test NESRECOMP_HAS_PATHMAP"
     directories:
-      source: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-bzwb5q"
-      binary: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-bzwb5q"
+      source: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-upv2k2"
+      binary: "C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-upv2k2"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
       CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -1355,22 +1225,22 @@ events:
       variable: "NESRECOMP_HAS_PATHMAP"
       cached: true
       stdout: |
-        Change Dir: 'C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-bzwb5q'
+        Change Dir: 'C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-upv2k2'
         
-        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a1af9.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_56b77.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.60+43b635718 for .NET Framework
-        Build started 13/12/2026 10:58:36 PM.
+        Build started 18/12/2026 1:09:13 PM.
         
-        Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\cmTC_a1af9.vcxproj" on node 1 (default targets).
+        Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\cmTC_56b77.vcxproj" on node 1 (default targets).
         PrepareForBuild:
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\Debug\\".
-          Creating directory "cmTC_a1af9.dir\\Debug\\cmTC_a1af9.tlog\\".
+          Creating directory "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\Debug\\".
+          Creating directory "cmTC_56b77.dir\\Debug\\cmTC_56b77.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_a1af9.dir\\Debug\\cmTC_a1af9.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_a1af9.dir\\Debug\\cmTC_a1af9.tlog\\unsuccessfulbuild".
+          Creating "cmTC_56b77.dir\\Debug\\cmTC_56b77.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_56b77.dir\\Debug\\cmTC_56b77.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D NESRECOMP_HAS_PATHMAP /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /std:c11 /Fo"cmTC_a1af9.dir\\Debug\\\\" /Fd"cmTC_a1af9.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue  /experimental:deterministic /pathmap:C:/nesrecomp-check=build "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\src.c"
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D NESRECOMP_HAS_PATHMAP /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /std:c11 /Fo"cmTC_56b77.dir\\Debug\\\\" /Fd"cmTC_56b77.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue  /experimental:deterministic /pathmap:C:/nesrecomp-check=build "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\src.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35230 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
           Experimental features are provided as a preview of proposed language features,
@@ -1378,21 +1248,21 @@ events:
           note that these experimental features are non-standard, provided as-is without
           support, and subject to breaking changes or removal without notice. See
           http://go.microsoft.com/fwlink/?LinkID=691081 for details.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D NESRECOMP_HAS_PATHMAP /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /std:c11 /Fo"cmTC_a1af9.dir\\Debug\\\\" /Fd"cmTC_a1af9.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue  /experimental:deterministic /pathmap:C:/nesrecomp-check=build "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\src.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D NESRECOMP_HAS_PATHMAP /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /std:c11 /Fo"cmTC_56b77.dir\\Debug\\\\" /Fd"cmTC_56b77.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue  /experimental:deterministic /pathmap:C:/nesrecomp-check=build "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\src.c"
           src.c
         Link:
-          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\Debug\\cmTC_a1af9.exe" /INCREMENTAL /ILK:"cmTC_a1af9.dir\\Debug\\cmTC_a1af9.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-bzwb5q/Debug/cmTC_a1af9.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-bzwb5q/Debug/cmTC_a1af9.lib" /MACHINE:X64  /machine:x64 cmTC_a1af9.dir\\Debug\\src.obj
-          cmTC_a1af9.vcxproj -> C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\Debug\\cmTC_a1af9.exe
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\Debug\\cmTC_56b77.exe" /INCREMENTAL /ILK:"cmTC_56b77.dir\\Debug\\cmTC_56b77.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-upv2k2/Debug/cmTC_56b77.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Projects/Super Mario Bros. 2 Recomp/build/nesrecomp-host/CMakeFiles/CMakeScratch/TryCompile-upv2k2/Debug/cmTC_56b77.lib" /MACHINE:X64  /machine:x64 cmTC_56b77.dir\\Debug\\src.obj
+          cmTC_56b77.vcxproj -> C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\Debug\\cmTC_56b77.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_a1af9.dir\\Debug\\cmTC_a1af9.tlog\\unsuccessfulbuild".
-          Touching "cmTC_a1af9.dir\\Debug\\cmTC_a1af9.tlog\\cmTC_a1af9.lastbuildstate".
-        Done Building Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-bzwb5q\\cmTC_a1af9.vcxproj" (default targets).
+          Deleting file "cmTC_56b77.dir\\Debug\\cmTC_56b77.tlog\\unsuccessfulbuild".
+          Touching "cmTC_56b77.dir\\Debug\\cmTC_56b77.tlog\\cmTC_56b77.lastbuildstate".
+        Done Building Project "C:\\Projects\\Super Mario Bros. 2 Recomp\\build\\nesrecomp-host\\CMakeFiles\\CMakeScratch\\TryCompile-upv2k2\\cmTC_56b77.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.45
+        Time Elapsed 00:00:00.49
         
       exitCode: 0
 ...

@@ -1,4 +1,4 @@
-^C:\PROJECTS\SUPER MARIO BROS. 2 RECOMP\RL-ACHIEVEMENTS\SDK\CMAKELISTS.TXT
+^C:\PROJECTS\SUPER MARIO BROS. 2 RECOMP\RL-ACHIEVEMENTS\CMAKELISTS.TXT
 setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Projects/Super Mario Bros. 2 Recomp" "-BC:/Projects/Super Mario Bros. 2 Recomp/build" --check-stamp-file "C:/Projects/Super Mario Bros. 2 Recomp/build/rl-achievements/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd

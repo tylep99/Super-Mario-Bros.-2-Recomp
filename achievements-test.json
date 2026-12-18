@@ -1,12 +1,113 @@
 {
   "format": 1,
-  "game": "super-mario-bros-2-recomp",
+  "game": "smb2-usa-rev1",
   "source": "events",
   "console": "nes",
-  "versions": ">=1.0.0",
+  "versions": ">=0.3.5",
   "achievements": [
-    {"id": 1, "title": "Power On", "description": "The console finished powering on.", "points": 5, "type": "progression", "event": "test_power_on"},
-    {"id": 2, "title": "A Few Frames In", "description": "Play for about ten seconds.", "points": 5, "event": "test_ten_seconds"},
-    {"id": 3, "title": "State Loaded", "description": "Load a save state.", "points": 10, "event": "test_state_loaded"}
+    {
+      "id": 1,
+      "title": "The Subcon Adventure",
+      "description": "Complete World 1",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-1"
+    },
+    {
+      "id": 2,
+      "title": "Through the Desert",
+      "description": "Complete World 2",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-2"
+    },
+    {
+      "id": 3,
+      "title": "A Frozen Journey",
+      "description": "Complete World 3",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-3"
+    },
+    {
+      "id": 4,
+      "title": "Trouble in the Woods",
+      "description": "Complete World 4",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-4"
+    },
+    {
+      "id": 5,
+      "title": "Into the Clouds",
+      "description": "Complete World 5",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-5"
+    },
+    {
+      "id": 6,
+      "title": "The Final Stretch",
+      "description": "Complete World 6",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-world-6"
+    },
+    {
+      "id": 7,
+      "title": "Wart's Last Stand",
+      "description": "Defeat Wart and complete the game",
+      "points": 50,
+      "type": "win_condition",
+      "event": "beat-world-7"
+    },
+    {
+      "id": 8,
+      "title": "Just Getting Started",
+      "description": "Defeat Birdo at the end of World 1-1",
+      "points": 10,
+      "type": "progression",
+      "event": "beat-1-1"
+    },
+    {
+    "id": 9,
+    "title": "Mario's Moment",
+    "description": "Complete any level as Mario",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-mario"
+  },
+  {
+    "id": 9,
+    "title": "Luigi's Leap",
+    "description": "Complete any level as Luigi",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-luigi"
+  },
+  {
+    "id": 10,
+    "title": "Peach's Power",
+    "description": "Complete any level as Princess Peach",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-princess"
+  },
+  {
+    "id": 11,
+    "title": "Toad's Strength",
+    "description": "Complete any level as Toad",
+    "points": 5,
+    "type": "standard",
+    "event": "clear-level-toad"
+  },
+  {
+    "id": 12,
+    "title": "Subcon Legend",
+    "description": "Unlock every other achievement.",
+    "points": 50,
+    "type": "standard",
+    "event": "all-achievements"
+  }
   ]
 }

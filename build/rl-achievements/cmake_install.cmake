@@ -1,4 +1,4 @@
-# Install script for directory: C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk
+# Install script for directory: C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -46,15 +46,15 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE FILE FILES
-    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/include/rl_achievements.h"
-    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/include/rl_retroachievements.h"
+    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/include/rl_achievements.h"
+    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/include/rl_retroachievements.h"
     )
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}" TYPE FILE FILES
-    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/../LICENSE"
-    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk/../README.md"
+    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/../LICENSE"
+    "C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/../README.md"
     )
 endif()
 
