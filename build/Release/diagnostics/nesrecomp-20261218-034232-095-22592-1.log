@@ -1,0 +1,89 @@
+[diagnostics] session version=development revision=unknown pointer_bits=64 time=UTC backend=cycle
+[diagnostics] Windows pid=22592 minidump_handler=ready dbghelp=ready processors=20
+[diagnostics] CPU=Intel64 Family 6 Model 154 Stepping 3, GenuineIntel SSE2=1
+[diagnostics] executable=SMB2USA-native.exe module_base=00007FF748170000
+[diagnostics] Windows version=10.0 build=26300
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=5
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=Intel(R) UHD Graphics flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] display adapter=NVIDIA GeForce RTX 3050 Ti Laptop GPU flags=0
+[diagnostics] startup: entered main; initializing host
+[diagnostics] mod catalog ready game=smb2-usa-rev1 target_crc32=ca594ace
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] entering launcher
+[diagnostics] PLAY: committing selected mods and verifying ROM
+[diagnostics] enabled mod package=nesrecomp.developer.replay version=1.0.0 feature=replay-capture
+[diagnostics] PLAY commit result=1
+[diagnostics] launcher returned action=0
+[diagnostics] launcher handoff result=0
+[diagnostics] settings scale=3 fullscreen=0 integer=1 linear=0 audio=1 volume=100 skip_launcher=0 view=0 SDL=2.30.0 platform=Windows
+[diagnostics] reading selected ROM
+[diagnostics] starting selected mod plugins
+[diagnostics] machine powered on mapper=4 native_prg_hash=9E35ED9C actual_prg_hash=9E35ED9C
+[diagnostics] initializing game presentation
+[diagnostics] game presentation ready
+[diagnostics] initializing SDL video/controllers/audio
+[diagnostics] game window ready driver=windows renderer=direct3d flags=14 texture=256x240 displays=1
+[diagnostics] audio device=2 driver=wasapi rate=48000 device_rate=48000 bridge=recomp-audio-core game_controllers=0
+[diagnostics] [replay] recording to C:/Projects/Super Mario Bros. 2 Recomp/build/Release/diagnostics/game-replay-20261218-144238-22592-NNNNNN.cycreplay (background writer; one hour or 256 MiB of checkpoints; attach every segment and sidecar, or ask for one bug-report file: TCP replay_report)
+[diagnostics] heartbeat frame=1 cycles=27394 pc=FF5D
+[diagnostics] heartbeat frame=300 cycles=8931768 pc=EAC3
+[diagnostics] heartbeat frame=600 cycles=17865928 pc=EAC5
+[diagnostics] heartbeat frame=900 cycles=26800077 pc=EAC3
+[diagnostics] heartbeat frame=1200 cycles=35734241 pc=EAC3
+[diagnostics] heartbeat frame=1500 cycles=44668392 pc=EAC5
+[diagnostics] heartbeat frame=1800 cycles=53602541 pc=EAC5
+[diagnostics] heartbeat frame=2100 cycles=62536692 pc=EAC3
+[diagnostics] heartbeat frame=2400 cycles=71470842 pc=EAC3
+[diagnostics] heartbeat frame=2700 cycles=80404992 pc=EAC3
+[diagnostics] heartbeat frame=3000 cycles=89339142 pc=EAC3
+[diagnostics] heartbeat frame=3300 cycles=98273294 pc=EAC5
+[diagnostics] heartbeat frame=3600 cycles=107207445 pc=EAC3
+[diagnostics] heartbeat frame=3900 cycles=116141598 pc=EAC3
+[diagnostics] heartbeat frame=4200 cycles=125075749 pc=EAC3
+[diagnostics] heartbeat frame=4500 cycles=134009898 pc=EAC3
+[diagnostics] heartbeat frame=4800 cycles=142944048 pc=EAC3
+[diagnostics] heartbeat frame=5100 cycles=151878197 pc=EAC5
+[diagnostics] heartbeat frame=5400 cycles=160812347 pc=EAC3
+[diagnostics] heartbeat frame=5700 cycles=169746497 pc=EAC3
+[diagnostics] heartbeat frame=6000 cycles=178680647 pc=EAC3
+[diagnostics] heartbeat frame=6300 cycles=187614799 pc=EAC5
+[diagnostics] heartbeat frame=6600 cycles=196548949 pc=EAC3
+[diagnostics] heartbeat frame=6900 cycles=205483099 pc=EAC3
+[diagnostics] heartbeat frame=7200 cycles=214417255 pc=EAC3
+[diagnostics] heartbeat frame=7500 cycles=223351413 pc=EAC5
+[diagnostics] heartbeat frame=7800 cycles=232285565 pc=EAC5
+[diagnostics] heartbeat frame=8100 cycles=241219715 pc=EAC3
+[diagnostics] heartbeat frame=8400 cycles=250153865 pc=EAC3
+[diagnostics] heartbeat frame=8700 cycles=259088013 pc=EAC5
+[diagnostics] heartbeat frame=9000 cycles=268022165 pc=EAC5
+[diagnostics] heartbeat frame=9300 cycles=276956315 pc=EAC3
+[diagnostics] heartbeat frame=9600 cycles=285890477 pc=EAC3
+[diagnostics] heartbeat frame=9900 cycles=294824627 pc=EAC3
+[diagnostics] heartbeat frame=10200 cycles=303758780 pc=EAC5
+[diagnostics] heartbeat frame=10500 cycles=312692932 pc=EAC5
+[diagnostics] heartbeat frame=10800 cycles=321627095 pc=EAC5
+[diagnostics] heartbeat frame=11100 cycles=330561243 pc=EAC3
+[diagnostics] heartbeat frame=11400 cycles=339495393 pc=EAC5
+[diagnostics] heartbeat frame=11700 cycles=348429543 pc=EAC5
+[diagnostics] heartbeat frame=12000 cycles=357363693 pc=EAC5
+[diagnostics] heartbeat frame=12300 cycles=366297843 pc=EAC5
+[diagnostics] heartbeat frame=12600 cycles=375231995 pc=EAC3
+[diagnostics] heartbeat frame=12900 cycles=384166150 pc=EAC3
+[diagnostics] heartbeat frame=13200 cycles=393100301 pc=EAC3
+[diagnostics] heartbeat frame=13500 cycles=402034451 pc=EAC5
+[diagnostics] heartbeat frame=13800 cycles=410968600 pc=EAC5
+[diagnostics] heartbeat frame=14100 cycles=419902751 pc=EAC5
+[diagnostics] heartbeat frame=14400 cycles=428836900 pc=EAC3
+[diagnostics] heartbeat frame=14700 cycles=437771051 pc=EAC5
+[diagnostics] heartbeat frame=15000 cycles=446705200 pc=EAC5
+[diagnostics] heartbeat frame=15300 cycles=455639353 pc=EAC5
+[diagnostics] heartbeat frame=15600 cycles=464573502 pc=EAC5
+[diagnostics] heartbeat frame=15900 cycles=473507653 pc=EAC3
+[diagnostics] heartbeat frame=16200 cycles=482441802 pc=EAC5
+[diagnostics] heartbeat frame=16500 cycles=491375960 pc=EAC5
+[diagnostics] heartbeat frame=16800 cycles=500310111 pc=EAC5

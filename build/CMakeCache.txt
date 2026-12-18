@@ -207,7 +207,7 @@ CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Git command line client
-GIT_EXECUTABLE:FILEPATH=C:/Program Files/Git/ucrt64/bin/git.exe
+GIT_EXECUTABLE:FILEPATH=C:/Program Files/Git/cmd/git.exe
 
 //Path to a file.
 MSVC_REDIST_DIR:PATH=C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Redist/MSVC/14.44.35112
@@ -293,9 +293,6 @@ RECOMP_UI_ROOT:PATH=C:/Projects/Super Mario Bros. 2 Recomp/recomp-ui
 
 //Build recomp-ui against SDL3 instead of the SDL2 fallback
 RECOMP_UI_SDL3:BOOL=OFF
-
-//Recomp Achievements SDK checkout
-RL_ACHIEVEMENTS_ROOT:PATH=C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk
 
 //Build the RetroAchievements part (rl_retroachievements.h)
 RL_ACH_RETROACHIEVEMENTS:BOOL=OFF
@@ -431,7 +428,7 @@ rl_achievements_BINARY_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/build/r
 rl_achievements_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
-rl_achievements_SOURCE_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements/sdk
+rl_achievements_SOURCE_DIR:STATIC=C:/Projects/Super Mario Bros. 2 Recomp/rl-achievements
 
 
 ########################
