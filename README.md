@@ -6,7 +6,7 @@ A native Windows recompilation of **Super Mario Bros. 2 (USA, Rev 1)** using the
 
 The recompilation is an early baseline, not a completed playthrough-verified port. Native code is generated from profiled game code; other code can run through the runtime interpreter. Only the USA Rev 1 ROM is supported by the current RecompLauncher profile.
 
-**Current version: v0.3.5** (includes Recomp Achievements 3)
+**Current version: v0.4.0** (includes Recomp Achievements 3)
 
 ## Install and play
 
