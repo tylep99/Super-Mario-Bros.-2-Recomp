@@ -64,7 +64,7 @@
     {
       "id": 8,
       "title": "Just Getting Started",
-      "description": "Defeat Birdo at the end of World 1",
+      "description": "Defeat Birdo at the end of World 1-1",
       "points": 10,
       "type": "progression",
       "event": "beat-1-1"
