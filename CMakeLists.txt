@@ -4,7 +4,7 @@ project(SuperMarioBros2USARecomp C CXX)
 set(NESRECOMP_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/nesrecomp" CACHE PATH "NESRecomp engine checkout")
 set(NESRECOMP_ROM "${CMAKE_CURRENT_SOURCE_DIR}/Super Mario Bros. 2 (USA) (Rev 1).nes" CACHE FILEPATH "Input ROM")
 
-# 1. Build the RecompAchievements C library
+# 1. Build the rl-achievements C library
 add_subdirectory(rl-achievements)
 
 include("${NESRECOMP_ROOT}/runner/cyc/project.cmake")
@@ -18,11 +18,11 @@ nesrecomp_add_cycle_game(SMB2USA_native
 )
 set_target_properties(SMB2USA_native PROPERTIES OUTPUT_NAME "SMB2USA-native")
 
-# 3. Link RecompAchievements to SMB2USA_native (the actual game executable)
+# 3. Link rl-achievements to SMB2USA_native
 target_link_libraries(SMB2USA_native PRIVATE rl_achievements)
 target_include_directories(SMB2USA_native PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/rl-achievements/include")
 
-# Your existing Windows launcher executable (unchanged)
+# Your existing Windows launcher executable
 add_executable(SMB2USA WIN32 game_launcher.cpp)
 target_compile_features(SMB2USA PRIVATE cxx_std_17)
 target_compile_definitions(SMB2USA PRIVATE UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
