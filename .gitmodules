@@ -1,6 +1,6 @@
 [submodule "rl-achievements"]
 	path = rl-achievements
-	url = https://github.com/elripalda/RecompAchievements
+	url = https://github.com/tylep99/RecompAchievements
 [submodule "nesrecomp"]
 	path = nesrecomp
 	url = https://github.com/mstan/nesrecomp.git
