@@ -22,7 +22,7 @@
     }
   ],
   "start": {
-    "program": ["SMB2USA.exe"],
+    "program": ["SMB2USA-native.exe"],
     "args": ["{input:game}"]
   },
   "config": [
