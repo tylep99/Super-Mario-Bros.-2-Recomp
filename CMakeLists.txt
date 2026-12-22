@@ -22,11 +22,6 @@ set_target_properties(SMB2USA_native PROPERTIES OUTPUT_NAME "SMB2USA-native")
 target_link_libraries(SMB2USA_native PRIVATE rl_achievements)
 target_include_directories(SMB2USA_native PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/rl-achievements/include")
 
-# Your existing Windows launcher executable
-add_executable(SMB2USA WIN32 game_launcher.cpp)
-target_compile_features(SMB2USA PRIVATE cxx_std_17)
-target_compile_definitions(SMB2USA PRIVATE UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
-target_link_libraries(SMB2USA PRIVATE shell32)
-if(MSVC)
-    set_property(TARGET SMB2USA PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
-endif()
+# No separate launcher wrapper; SMB2USA-native includes recomp-ui.
+# Run SMB2USA-native.exe (or SMB2USA-native on Linux/macOS) directly.
+# Control launcher visibility via config.ini: [Launcher] SkipLauncher = 1

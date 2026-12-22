@@ -1,123 +1,223 @@
-#include <windows.h>
-#include <shellapi.h>
+#include <cstring>
+#include <filesystem>
+#include <iostream>
 #include <string>
 #include <vector>
+#include <cstdlib>
+
+#if defined(_WIN32)
+#include <windows.h>
+#include <shellapi.h>
+#elif defined(__APPLE__)
+#include <mach-o/dyld.h>
+#include <unistd.h>
+#include <sys/wait.h>
+#else
+#include <unistd.h>
+#include <sys/wait.h>
+#endif
+
+namespace fs = std::filesystem;
 
 namespace {
-constexpr wchar_t kRomName[] = L"Super Mario Bros. 2 (USA) (Rev 1).nes";
-constexpr wchar_t kEngineName[] = L"SMB2USA-native.exe";
+constexpr char kRomName[] = "Super Mario Bros. 2 (USA) (Rev 1).nes";
+#if defined(_WIN32)
+constexpr char kEngineName[] = "SMB2USA-native.exe";
+#else
+constexpr char kEngineName[] = "SMB2USA-native";
+#endif
 
-std::wstring QuoteArgument(const std::wstring& argument) {
-    std::wstring quoted = L"\"";
-    size_t slashes = 0;
-    for (wchar_t ch : argument) {
-        if (ch == L'\\') {
-            ++slashes;
-        } else if (ch == L'\"') {
-            quoted.append(slashes * 2 + 1, L'\\');
-            quoted.push_back(ch);
-            slashes = 0;
-        } else {
-            quoted.append(slashes, L'\\');
-            slashes = 0;
-            quoted.push_back(ch);
-        }
-    }
-    quoted.append(slashes * 2, L'\\');
-    quoted.push_back(L'\"');
-    return quoted;
+std::string GetModuleDir() {
+#if defined(_WIN32)
+    wchar_t modulePath[MAX_PATH];
+    DWORD len = GetModuleFileNameW(nullptr, modulePath, MAX_PATH);
+    if (len == 0 || len == MAX_PATH) return {};
+    std::wstring wpath(modulePath, len);
+    size_t pos = wpath.find_last_of(L"\\/");
+    if (pos == std::wstring::npos) return {};
+    return std::string(wpath.begin(), wpath.begin() + pos);
+#elif defined(__APPLE__)
+    uint32_t size = 0;
+    _NSGetExecutablePath(nullptr, &size);
+    std::string buf(size, '\0');
+    if (_NSGetExecutablePath(buf.data(), &size) != 0) return {};
+    return fs::path(buf.c_str()).parent_path().string();
+#else
+    char buf[4096];
+    ssize_t len = readlink("/proc/self/exe", buf, sizeof(buf) - 1);
+    if (len <= 0) return {};
+    buf[len] = '\0';
+    return fs::path(buf).parent_path().string();
+#endif
 }
 
-std::wstring FullPath(const std::wstring& path) {
-    DWORD needed = GetFullPathNameW(path.c_str(), 0, nullptr, nullptr);
-    if (!needed) return {};
-    std::vector<wchar_t> buffer(needed);
-    DWORD written = GetFullPathNameW(path.c_str(), needed, buffer.data(), nullptr);
-    return written && written < needed ? std::wstring(buffer.data(), written) : std::wstring();
+bool FileExists(const std::string& path) {
+#if defined(_WIN32)
+    DWORD attrs = GetFileAttributesA(path.c_str());
+    return attrs != INVALID_FILE_ATTRIBUTES && !(attrs & FILE_ATTRIBUTE_DIRECTORY);
+#else
+    return fs::exists(path) && fs::is_regular_file(path);
+#endif
 }
 
-bool IsFile(const std::wstring& path) {
-    DWORD attributes = GetFileAttributesW(path.c_str());
-    return attributes != INVALID_FILE_ATTRIBUTES && !(attributes & FILE_ATTRIBUTE_DIRECTORY);
+std::string GetFullPath(const std::string& path) {
+#if defined(_WIN32)
+    char fullPath[MAX_PATH];
+    DWORD len = GetFullPathNameA(path.c_str(), MAX_PATH, fullPath, nullptr);
+    if (len == 0 || len >= MAX_PATH) return {};
+    return std::string(fullPath, len);
+#else
+    return fs::absolute(path).string();
+#endif
 }
 
-void ShowError(const wchar_t* message) {
-    MessageBoxW(nullptr, message, L"Super Mario Bros. 2", MB_OK | MB_ICONERROR);
-}
+void ShowError(const std::string& message) {
+#if defined(_WIN32)
+    MessageBoxA(nullptr, message.c_str(), "Super Mario Bros. 2", MB_OK | MB_ICONERROR);
+#else
+    std::cerr << "Error: " << message << std::endl;
+#endif
 }
 
-int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
-    wchar_t modulePath[32768] = {};
-    DWORD moduleLength = GetModuleFileNameW(nullptr, modulePath, _countof(modulePath));
-    if (!moduleLength || moduleLength >= _countof(modulePath)) {
-        ShowError(L"Could not locate the game folder.");
-        return 1;
-    }
-    std::wstring module(modulePath, moduleLength);
-    size_t separator = module.find_last_of(L"\\/");
-    if (separator == std::wstring::npos) {
-        ShowError(L"Could not locate the game folder.");
-        return 1;
-    }
-    std::wstring gameDir = module.substr(0, separator);
-    std::wstring engine = gameDir + L"\\" + kEngineName;
-    if (!IsFile(engine)) {
-        ShowError(L"The recompiled game files are missing. Run setup.exe again to repair the game folder.");
-        return 1;
+std::vector<std::string> GetArguments(int argc, char* argv[]) {
+    std::vector<std::string> args;
+    std::string gameDir = GetModuleDir();
+    std::string enginePath = gameDir + "/" + kEngineName;
+
+    if (!FileExists(enginePath)) {
+        ShowError("The recompiled game files are missing. Run setup again to repair the game folder.");
+        return {};
     }
 
-    int argc = 0;
-    LPWSTR* argv = CommandLineToArgvW(GetCommandLineW(), &argc);
-    if (!argv) {
-        ShowError(L"Could not read the game launch options.");
-        return 1;
-    }
-    std::vector<std::wstring> arguments;
     if (argc > 1) {
         // RecompLauncher supplies the player's ROM as the first argument.
-        // Preserve any additional launch options unchanged.
-        std::wstring rom = FullPath(argv[1]);
-        if (!IsFile(rom)) {
-            LocalFree(argv);
-            ShowError(L"The selected game ROM could not be found.");
-            return 1;
+        std::string rom = GetFullPath(argv[1]);
+        if (!FileExists(rom)) {
+            ShowError("The selected game ROM could not be found.");
+            return {};
         }
-        arguments.push_back(rom);
-        for (int i = 2; i < argc; ++i) arguments.emplace_back(argv[i]);
+        args.push_back(rom);
+        for (int i = 2; i < argc; ++i) args.push_back(argv[i]);
     } else {
-        std::wstring rom = gameDir + L"\\" + kRomName;
-        if (!IsFile(rom)) {
-            // In the development build, the ROM remains in the project root.
-            rom = FullPath(gameDir + L"\\..\\..\\" + kRomName);
+        // A release keeps the ROM beside the executable. A development build
+        // leaves it in the project root, which is a few levels above the
+        // build directory, so walk up until it turns up.
+        std::string rom = gameDir + "/" + kRomName;
+        fs::path dir = gameDir;
+        for (int i = 0; !FileExists(rom) && i < 6 && dir.has_parent_path(); ++i) {
+            dir = dir.parent_path();
+            rom = (dir / kRomName).string();
         }
-        if (!IsFile(rom)) {
-            LocalFree(argv);
-            ShowError(L"The game ROM is missing. Run setup.exe and select the supported .nes file.");
-            return 1;
+        if (!FileExists(rom)) {
+            ShowError("The game ROM is missing. Run setup and select the supported .nes file.");
+            return {};
         }
-        arguments.push_back(rom);
+        args.push_back(GetFullPath(rom));
     }
-    LocalFree(argv);
+    return args;
+}
 
-    std::wstring commandLine = QuoteArgument(engine);
-    for (const auto& argument : arguments) {
-        commandLine.push_back(L' ');
-        commandLine += QuoteArgument(argument);
+int LaunchGame(const std::vector<std::string>& args, const std::string& enginePath) {
+    if (args.empty()) return 1;
+
+#if defined(_WIN32)
+    // Build command line for CreateProcess
+    std::string cmdLine = "\"" + enginePath + "\"";
+    for (const auto& arg : args) {
+        cmdLine += " \"" + arg + "\"";
     }
-    std::vector<wchar_t> mutableCommand(commandLine.begin(), commandLine.end());
-    mutableCommand.push_back(L'\0');
-    STARTUPINFOW startup{};
-    startup.cb = sizeof(startup);
-    PROCESS_INFORMATION process{};
-    if (!CreateProcessW(engine.c_str(), mutableCommand.data(), nullptr, nullptr, FALSE,
-                        0, nullptr, gameDir.c_str(), &startup, &process)) {
-        ShowError(L"Windows could not start the recompiled game.");
+
+    STARTUPINFOA si = { sizeof(si) };
+    PROCESS_INFORMATION pi;
+    if (!CreateProcessA(enginePath.c_str(), &cmdLine[0], nullptr, nullptr, FALSE,
+                        0, nullptr, GetModuleDir().c_str(), &si, &pi)) {
+        ShowError("Could not start the recompiled game.");
         return 1;
     }
-    CloseHandle(process.hThread);
-    WaitForSingleObject(process.hProcess, INFINITE);
+    CloseHandle(pi.hThread);
+    WaitForSingleObject(pi.hProcess, INFINITE);
     DWORD exitCode = 1;
-    GetExitCodeProcess(process.hProcess, &exitCode);
-    CloseHandle(process.hProcess);
+    GetExitCodeProcess(pi.hProcess, &exitCode);
+    CloseHandle(pi.hProcess);
     return static_cast<int>(exitCode);
+#else
+    // Linux/macOS: use fork/exec
+    pid_t pid = fork();
+    if (pid < 0) {
+        ShowError("Could not start the recompiled game.");
+        return 1;
+    }
+    if (pid == 0) {
+        // Child process
+        std::vector<char*> argv;
+        argv.push_back(const_cast<char*>(enginePath.c_str()));
+        for (const auto& arg : args) {
+            argv.push_back(const_cast<char*>(arg.c_str()));
+        }
+        argv.push_back(nullptr);
+        execv(enginePath.c_str(), argv.data());
+        // If execv returns, it failed
+        std::cerr << "execv failed: " << strerror(errno) << std::endl;
+        _exit(1);
+    } else {
+        // Parent process
+        int status;
+        waitpid(pid, &status, 0);
+        if (WIFEXITED(status)) return WEXITSTATUS(status);
+        return 1;
+    }
+#endif
+}
+} // namespace
+
+// Forward declaration for cross-platform entry point
+int main_impl(int argc, char* argv[]);
+
+#if defined(_WIN32)
+// Windows GUI app needs WinMain, but we'll convert to main-style args
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
+    int argc = 0;
+    LPWSTR* wargv = CommandLineToArgvW(GetCommandLineW(), &argc);
+    if (!wargv) return 1;
+
+    std::vector<std::string> argv;
+    argv.reserve(argc);
+    for (int i = 0; i < argc; ++i) {
+        int len = WideCharToMultiByte(CP_UTF8, 0, wargv[i], -1, nullptr, 0, nullptr, nullptr);
+        std::string s(len - 1, '\0');
+        WideCharToMultiByte(CP_UTF8, 0, wargv[i], -1, &s[0], len, nullptr, nullptr);
+        argv.push_back(s);
+    }
+    LocalFree(wargv);
+
+    std::vector<char*> cargv;
+    cargv.reserve(argv.size() + 1);
+    for (auto& s : argv) cargv.push_back(s.data());
+    cargv.push_back(nullptr);
+
+    return main_impl(static_cast<int>(argv.size()), cargv.data());
+}
+#else
+int main(int argc, char* argv[]) {
+    return main_impl(argc, argv);
+}
+#endif
+
+int main_impl(int argc, char* argv[]) {
+    std::string gameDir = GetModuleDir();
+    if (gameDir.empty()) {
+        ShowError("Could not locate the game folder.");
+        return 1;
+    }
+
+    std::string enginePath = gameDir + "/" + kEngineName;
+    if (!FileExists(enginePath)) {
+        ShowError("The recompiled game files are missing. Run setup again to repair the game folder.");
+        return 1;
+    }
+
+    auto args = GetArguments(argc, argv);
+    if (args.empty()) return 1;
+
+    return LaunchGame(args, enginePath);
 }
