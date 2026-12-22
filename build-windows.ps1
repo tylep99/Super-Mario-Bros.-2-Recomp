@@ -1,19 +1,21 @@
 #!/usr/bin/env pwsh
 <#
 .SYNOPSIS
-    Build and package Super Mario Bros. 2 (USA) Recomp for Windows
+    Build and package Super Mario Bros. 2 (USA) Recomp for Windows.
 .DESCRIPTION
-    Builds the release profile and packages a portable ZIP using the engine's package_cycle_windows.ps1
+    Builds the release profile with MSVC (default) or MinGW, then packages the
+    runtime folder (executable, SDL2, assets, mods runtime, recomplauncher.json)
+    into a portable ZIP.
 .PARAMETER Rom
-    Path to the Super Mario Bros. 2 (USA) (Rev 1).nes ROM
+    Path to the Super Mario Bros. 2 (USA) (Rev 1).nes ROM.
 .PARAMETER Version
-    Version string for the package (e.g., "0.3.5")
+    Version string for the package (e.g. "0.5.0").
 .PARAMETER Toolchain
-    Build toolchain: "MinGW" (default) or "MSVC"
+    "MSVC" (default, Visual Studio 2022) or "MinGW".
 .PARAMETER NoPackage
-    Build without packaging (quick local build)
+    Build only; do not create the portable ZIP.
 .PARAMETER OutDir
-    Output directory for the package (default: release-windows)
+    Output directory for the ZIP (default: release-windows).
 #>
 
 param(
@@ -23,8 +25,8 @@ param(
     [Parameter(Mandatory=$true)]
     [string]$Version,
 
-    [ValidateSet("MinGW", "MSVC")]
-    [string]$Toolchain = "MinGW",
+    [ValidateSet("MSVC", "MinGW")]
+    [string]$Toolchain = "MSVC",
 
     [switch]$NoPackage,
 
@@ -34,72 +36,58 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$Engine = Join-Path $PSScriptRoot "nesrecomp"
 $Repo = $PSScriptRoot
-$AppName = "Super Mario Bros. 2"
 $Target = "SMB2USA-native"
 $ReleaseSlug = "smb2-usa-rev1"
-$RomExts = "nes"
+$BuildDir = if ($Toolchain -eq "MSVC") { Join-Path $Repo "build" } else { Join-Path $Repo "build-mingw" }
 
-# Set up environment for the engine's packaging script
-$env:NES_ENGINE = $Engine
-$env:REPO = $Repo
-$env:APP_NAME = $AppName
-$env:CMAKE_TARGET = $Target
-$env:RELEASE_SLUG = $ReleaseSlug
-$env:ROM_EXTS = $RomExts
+# Release builds must be clean; remove any cached generator mismatch.
+if (Test-Path $BuildDir) { Remove-Item $BuildDir -Recurse -Force }
 
-# Build configuration
-$Config = "Release"
-$BuildDir = if ($Toolchain -eq "MSVC") { "$Repo/build" } else { "$Repo/build-mingw" }
-$CMakeArgs = @(
+Write-Host "==================== Super Mario Bros. 2 (Windows $Toolchain) ===================="
+
+# Configure
+$configureArgs = @(
     "-S", $Repo
     "-B", $BuildDir
-    "-DCMAKE_BUILD_TYPE=Release"
     "-DNESRECOMP_BUILD_PROFILE=release"
     "-DNESRECOMP_ROM=$Rom"
 )
-
-if ($Toolchain -eq "MinGW") {
-    $CMakeArgs += "-G", "MinGW Makefiles"
-    $env:CC = "x86_64-w64-mingw32-gcc"
-    $env:CXX = "x86_64-w64-mingw32-g++"
+if ($Toolchain -eq "MSVC") {
+    $configureArgs += "-G", "Visual Studio 17 2022", "-A", "x64"
+} else {
+    $configureArgs += "-G", "MinGW Makefiles", "-DCMAKE_BUILD_TYPE=Release"
 }
 
-Write-Host "==================== $AppName (Windows $Toolchain) ===================="
+& cmake @configureArgs
+if ($LASTEXITCODE -ne 0) { throw "CMake configure failed." }
 
-# Configure and build
-& python3 "$Engine/tools/build_record.py" prepare --build $BuildDir
-cmake @CMakeArgs
-cmake --build $BuildDir --config Release --parallel 4
+# Build
+& cmake --build $BuildDir --config Release --parallel 4
+if ($LASTEXITCODE -ne 0) { throw "CMake build failed." }
 
-# Locate the built executable
+# Locate the executable
 $Bin = Get-ChildItem -Recurse -Depth 3 -File -Path $BuildDir |
-    Where-Object { $_.Name -eq "$Target.exe" -and (file $_.FullName | Select-String "PE32") } |
+    Where-Object { $_.Name -eq "$Target.exe" } |
     Select-Object -First 1
-if (-not $Bin) { throw "ERROR: no PE32 executable named '$Target.exe' under $BuildDir" }
-Write-Host "      ELF: $($Bin.FullName) $(('{0:N1} MB' -f ($Bin.Length/1MB)))"
+if (-not $Bin) { throw "ERROR: no '$Target.exe' under $BuildDir" }
+$BinDir = $Bin.DirectoryName
+Write-Host "      EXE: $($Bin.FullName) $(('{0:N1} MB' -f ($Bin.Length/1MB)))"
 
 if ($NoPackage) {
-    Write-Host "      (--no-package) done."
+    Write-Host "      (NoPackage) done."
     exit 0
 }
 
-# Package using engine script
-$PackageArgs = @(
-    "-ProjectRoot", $Repo
-    "-Target", $Target
-    "-Title", $AppName
-    "-Rom", $Rom
-    "-Version", $Version
-    "-OutDir", $OutDir
-)
+# Stage the portable package: everything beside the exe plus the launcher manifest.
+$portableDir = Join-Path $OutDir "Super Mario Bros. 2 Recomp"
+$portableZip = Join-Path $OutDir "$ReleaseSlug-windows-$Version-x64.zip"
+if (Test-Path $portableDir) { Remove-Item $portableDir -Recurse -Force }
+New-Item -ItemType Directory -Path $portableDir -Force | Out-Null
+Copy-Item (Join-Path $BinDir '*') $portableDir -Recurse -Force
+Copy-Item (Join-Path $Repo 'recomplauncher.json') (Join-Path $portableDir 'recomplauncher.json') -Force
+if (Test-Path $portableZip) { Remove-Item $portableZip -Force }
+Compress-Archive -Path (Join-Path $portableDir '*') -DestinationPath $portableZip -CompressionLevel Optimal
+if (-not (Test-Path $portableZip)) { throw 'Portable archive was not created.' }
 
-if ($Toolchain -eq "MSVC") {
-    $PackageArgs += "-Toolchain", "MSVC"
-}
-
-Write-Host "Packaging..."
-& "$Engine/tools/package_cycle_windows.ps1" @PackageArgs
-
-Write-Host "Done. Output in $OutDir/"
+Write-Host "      BUILT: $portableZip"
