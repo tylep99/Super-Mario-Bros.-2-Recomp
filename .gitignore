@@ -1,1 +1,10 @@
 /build/cycle-SMB2USA_native/*/generated/
+
+# ROM files — never commit or push these
+*.nes
+*.sfc
+*.smc
+*.rom
+*.bin
+Super Mario Bros. 2 (USA) (Rev 1).nes
+game/Super Mario Bros. 2 (USA) (Rev 1).nes
